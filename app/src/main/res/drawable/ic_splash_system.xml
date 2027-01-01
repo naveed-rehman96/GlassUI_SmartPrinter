@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Printer from the animated splash, shown by the system splash screen just before it.
+     Kept inside the middle two thirds, because the system crops the icon to a circle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="360"
+    android:viewportHeight="360">
+    <group android:translateX="60" android:translateY="72">
+        <path android:fillColor="#BCD4F5" android:pathData="M68,86 L75,49 Q76,42 83,42 L157,42 Q164,42 165,49 L172,86 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M86,18 H154 Q158,18 158,22 V84 H82 V22 Q82,18 86,18 Z" />
+        <path android:fillColor="#F5F9FF" android:pathData="M62,78 H178 Q196,78 196,96 V128 Q196,146 178,146 H62 Q44,146 44,128 V96 Q44,78 62,78 Z" />
+        <path android:fillColor="#DCE9FB" android:pathData="M44,112 H196 V128 Q196,146 178,146 H62 Q44,146 44,128 Z" />
+        <path android:fillColor="#12307E" android:pathData="M62,88 H100 Q104,88 104,92 V101 Q104,105 100,105 H62 Q58,105 58,101 V92 Q58,88 62,88 Z" />
+        <path android:fillColor="#0A1F6B" android:pathData="M71.5,122.5 H168.5 Q172,122.5 172,126 Q172,129.5 168.5,129.5 H71.5 Q68,129.5 68,126 Q68,122.5 71.5,122.5 Z" />
+        <path android:fillColor="#22C55E" android:pathData="M176,92 A4.6,4.6 0 1,1 175.99,92 Z" />
+    </group>
+</vector>

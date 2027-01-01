@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+<item android:state_enabled="false">
+<shape android:shape="rectangle">
+    <solid android:color="@color/glass_surface_subtle" />
+    <stroke android:width="@dimen/glass_stroke" android:color="@color/glass_disabled" />
+    <corners android:radius="@dimen/radius_pill" />
+</shape>
+</item>
+<item android:state_focused="true">
+<shape android:shape="rectangle">
+    <solid android:color="@color/glass_accent_tint" />
+    <stroke android:width="@dimen/glass_stroke_selected" android:color="@color/glass_selected_border" />
+    <corners android:radius="@dimen/radius_pill" />
+</shape>
+</item>
+<item>
+<ripple android:color="@color/glass_pressed">
+<item>
+<shape android:shape="rectangle">
+    <solid android:color="@color/glass_accent_tint" />
+    <stroke android:width="@dimen/glass_stroke" android:color="@color/glass_border_subtle" />
+    <corners android:radius="@dimen/radius_pill" />
+</shape>
+</item>
+<item android:id="@android:id/mask">
+<shape android:shape="rectangle">
+    <solid android:color="@color/white" />
+    <corners android:radius="@dimen/radius_pill" />
+</shape>
+</item>
+</ripple>
+</item>
+</selector>

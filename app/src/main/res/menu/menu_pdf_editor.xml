@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/pe_nav_pages"
+        android:icon="@drawable/ic_pe_pages"
+        android:title="@string/pe_tab_pages" />
+    <item
+        android:id="@+id/pe_nav_annotate"
+        android:icon="@drawable/ic_pe_annotate"
+        android:title="@string/pe_tab_annotate" />
+    <item
+        android:id="@+id/pe_nav_preview"
+        android:icon="@drawable/ic_pe_preview"
+        android:title="@string/pe_tab_preview" />
+    <item
+        android:id="@+id/pe_nav_reader"
+        android:icon="@drawable/ic_pe_reader"
+        android:title="@string/pe_tab_reader" />
+    <item
+        android:id="@+id/pe_nav_files"
+        android:icon="@drawable/ic_pe_files"
+        android:title="@string/pe_tab_files" />
+</menu>

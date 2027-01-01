@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Background: Deep Orange -->
+    <path android:fillColor="#F4511E"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Camera body -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M13,20L35,20Q37,20 37,22L37,37Q37,39 35,39L13,39Q11,39 11,37L11,22Q11,20 13,20Z"/>
+    <!-- Viewfinder bump -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M19.5,20L21,16L27,16L28.5,20Z"/>
+    <!-- Lens aperture (bg colour shows through white body) -->
+    <path android:fillColor="#F4511E"
+        android:pathData="M18.5,29.5A5.5,5.5 0,1,0 29.5,29.5A5.5,5.5 0,1,0 18.5,29.5Z"/>
+    <!-- Lens inner ring highlight -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.5"
+        android:pathData="M22,29.5A2,2 0,1,0 26,29.5A2,2 0,1,0 22,29.5Z"/>
+    <!-- Flash indicator -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M31,22.5L35.5,22.5L35.5,25L31,25Z"/>
+</vector>

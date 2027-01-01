@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    tools:context=".presentation.formats.FormatLayoutActivity">
+
+    <!-- Toolbar -->
+    <LinearLayout
+        style="@style/Widget.Glass.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="58dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_back"
+            android:contentDescription="@string/cd_back"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/select_layout"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold"
+            android:textColor="@color/colorTextPrimary"
+            android:layout_marginStart="12dp" />
+    </LinearLayout>
+
+
+
+    <!-- Cards grid -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Row 1: 2 Per Sheet  +  4 Per Sheet -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <!-- 2 Per Sheet -->
+                <LinearLayout
+                    android:id="@+id/card_format_2"
+                    android:layout_width="0dp"
+                    android:layout_height="195dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="14dp"
+                    android:background="@drawable/glass_selected_background">
+
+                    <!-- Preview: 2 stacked horizontal bars -->
+                    <LinearLayout
+                        android:layout_width="116dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <View
+                            android:tag="slot"
+                            android:layout_width="match_parent"
+                            android:layout_height="36dp"
+                            android:layout_marginBottom="10dp" />
+
+                        <View
+                            android:tag="slot"
+                            android:layout_width="match_parent"
+                            android:layout_height="36dp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/fmt_2_per_sheet"
+                        android:textSize="@dimen/text_body_large"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary"
+                        android:layout_marginTop="14dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/fmt_2_size"
+                        android:textSize="@dimen/text_caption"
+                        android:textColor="@color/colorTextSecondary"
+                        android:layout_marginTop="2dp" />
+                </LinearLayout>
+
+                <!-- 4 Per Sheet -->
+                <LinearLayout
+                    android:stateListAnimator="@animator/glass_press"
+                    android:id="@+id/card_format_4"
+                    android:layout_width="0dp"
+                    android:layout_height="195dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="14dp"
+                    android:background="@drawable/glass_card_background">
+
+                    <!-- Preview: 2×2 grid -->
+                    <LinearLayout
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="8dp">
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="24dp" android:layout_weight="1"
+                                android:layout_marginEnd="7dp" />
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="24dp" android:layout_weight="1" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="24dp" android:layout_weight="1"
+                                android:layout_marginEnd="7dp" />
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="24dp" android:layout_weight="1" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/fmt_4_per_sheet"
+                        android:textSize="@dimen/text_body_large"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary"
+                        android:layout_marginTop="14dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/fmt_4_size"
+                        android:textSize="@dimen/text_caption"
+                        android:textColor="@color/colorTextSecondary"
+                        android:layout_marginTop="2dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Row 2: 6 Per Sheet  +  8 Per Sheet -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- 6 Per Sheet -->
+                <LinearLayout
+                    android:stateListAnimator="@animator/glass_press"
+                    android:id="@+id/card_format_6"
+                    android:layout_width="0dp"
+                    android:layout_height="195dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="14dp"
+                    android:background="@drawable/glass_card_background">
+
+                    <!-- Preview: 3×2 grid -->
+                    <LinearLayout
+                        android:layout_width="106dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="7dp">
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="20dp" android:layout_weight="1"
+                                android:layout_marginEnd="5dp" />
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="20dp" android:layout_weight="1"
+                                android:layout_marginEnd="5dp" />
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="20dp" android:layout_weight="1" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="20dp" android:layout_weight="1"
+                                android:layout_marginEnd="5dp" />
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="20dp" android:layout_weight="1"
+                                android:layout_marginEnd="5dp" />
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="20dp" android:layout_weight="1" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/fmt_6_per_sheet"
+                        android:textSize="@dimen/text_body_large"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary"
+                        android:layout_marginTop="14dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/fmt_6_size"
+                        android:textSize="@dimen/text_caption"
+                        android:textColor="@color/colorTextSecondary"
+                        android:layout_marginTop="2dp" />
+                </LinearLayout>
+
+                <!-- 8 Per Sheet -->
+                <LinearLayout
+                    android:stateListAnimator="@animator/glass_press"
+                    android:id="@+id/card_format_8"
+                    android:layout_width="0dp"
+                    android:layout_height="195dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="14dp"
+                    android:background="@drawable/glass_card_background">
+
+                    <!-- Preview: 2×4 grid -->
+                    <LinearLayout
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <LinearLayout android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:orientation="horizontal"
+                            android:layout_marginBottom="5dp">
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="14dp" android:layout_weight="1"
+                                android:layout_marginEnd="7dp" />
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="14dp" android:layout_weight="1" />
+                        </LinearLayout>
+
+                        <LinearLayout android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:orientation="horizontal"
+                            android:layout_marginBottom="5dp">
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="14dp" android:layout_weight="1"
+                                android:layout_marginEnd="7dp" />
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="14dp" android:layout_weight="1" />
+                        </LinearLayout>
+
+                        <LinearLayout android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:orientation="horizontal"
+                            android:layout_marginBottom="5dp">
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="14dp" android:layout_weight="1"
+                                android:layout_marginEnd="7dp" />
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="14dp" android:layout_weight="1" />
+                        </LinearLayout>
+
+                        <LinearLayout android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:orientation="horizontal">
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="14dp" android:layout_weight="1"
+                                android:layout_marginEnd="7dp" />
+                            <View android:tag="slot" android:layout_width="0dp"
+                                android:layout_height="14dp" android:layout_weight="1" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/fmt_8_per_sheet"
+                        android:textSize="@dimen/text_body_large"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary"
+                        android:layout_marginTop="14dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/fmt_8_size"
+                        android:textSize="@dimen/text_caption"
+                        android:textColor="@color/colorTextSecondary"
+                        android:layout_marginTop="2dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Next button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp">
+
+        <Button
+            android:stateListAnimator="@animator/glass_press"
+            app:backgroundTint="@null"
+            android:id="@+id/btn_next"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/glass_button_primary"
+            android:text="@string/next"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_subtitle"
+            android:textStyle="bold"
+            android:textAllCaps="false" />
+    </LinearLayout>
+
+</LinearLayout>

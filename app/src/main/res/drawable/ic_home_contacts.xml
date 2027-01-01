@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Background: Indigo -->
+    <path android:fillColor="#3949AB"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Head circle -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M17,17A7,7 0,1,0 31,17A7,7 0,1,0 17,17Z"/>
+    <!-- Body / shoulders arc -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M6,44Q6,31 24,31Q42,31 42,44Z"/>
+    <!-- Contact card lines (top-right area, suggesting address book) -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.35"
+        android:pathData="M34,8L43,8L43,9.5L34,9.5Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.25"
+        android:pathData="M34,11.5L43,11.5L43,13L34,13Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.25"
+        android:pathData="M34,15L43,15L43,16.5L34,16.5Z"/>
+</vector>

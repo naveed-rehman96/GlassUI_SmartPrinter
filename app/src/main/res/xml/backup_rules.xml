@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Auto-backup rules (API < 31).
+    Exclude prefs that contain transient/device-specific data.
+-->
+<full-backup-content>
+    <!-- Daily AI generation counter resets each day; no need to back it up -->
+    <exclude domain="sharedpref" path="quiz_daily_limit.xml" />
+</full-backup-content>

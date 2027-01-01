@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#60A5FA</color>
+    <color name="colorPrimaryDark">#3F63E8</color>
+    <color name="colorSecondary">#A78BFA</color>
+    <color name="colorBackground">#0B1024</color>
+    <color name="colorSurface">#161D3A</color>
+    <color name="colorSurfaceVariant">#222B50</color>
+    <color name="colorTextPrimary">#F8FAFC</color>
+    <color name="colorTextSecondary">#B3BEE0</color>
+    <color name="colorTextHint">#8E9BC4</color>
+    <color name="colorBorder">#3B4672</color>
+    <color name="colorDivider">#2E3860</color>
+    <color name="colorNavUnselected">#9AA7D0</color>
+    <color name="colorNavSelected">#7DB4FF</color>
+    <color name="colorChipTextUnselected">#CBD5F5</color>
+    <color name="colorProgressTrack">#2E3860</color>
+    <color name="colorError">#FF8A8A</color>
+    <color name="colorWarning">#FFC069</color>
+    <color name="colorSuccess">#6EE7A0</color>
+    <color name="colorOnSurface">#F8FAFC</color>
+    <color name="colorOnSurfaceVariant">#B3BEE0</color>
+    <color name="colorPrimaryContainer">#26376F</color>
+    <color name="colorOnPrimaryContainer">#DBE7FF</color>
+    <color name="colorSuccessContainer">#173B33</color>
+    <color name="colorErrorContainer">#4A2036</color>
+    <color name="colorWarningContainer">#453223</color>
+    <color name="colorScrim">#99050816</color>
+    <color name="colorShimmerBase">#66303B66</color>
+    <color name="colorShimmerHighlight">#994A5790</color>
+    <color name="pastelMint">#1D3F4A</color>
+    <color name="pastelPeach">#453528</color>
+    <color name="pastelLavender">#332F66</color>
+    <color name="pastelRose">#4A2742</color>
+    <color name="pastelGreen">#1D4038</color>
+    <color name="pastelBlue">#26376F</color>
+</resources>

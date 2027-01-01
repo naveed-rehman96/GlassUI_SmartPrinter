@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Background: Forest Green -->
+    <path android:fillColor="#388E3C"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Board body -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M10,14L38,14Q40,14 40,16L40,41Q40,43 38,43L10,43Q8,43 8,41L8,16Q8,14 10,14Z"/>
+    <!-- Clip (bg colour on top of board) -->
+    <path android:fillColor="#388E3C"
+        android:pathData="M18,10Q18,8 20,8L28,8Q30,8 30,10L30,17L18,17Z"/>
+    <!-- Clip slot (white cutout in clip) -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M20,11Q20,10 21,10L27,10Q28,10 28,11L28,16L20,16Z"/>
+    <!-- Check item 1 -->
+    <path android:fillColor="#388E3C"
+        android:pathData="M13,23A2.5,2.5 0,1,0 18,23A2.5,2.5 0,1,0 13,23Z"/>
+    <path android:fillColor="#00000000"
+        android:pathData="M14.5,23L16,24.5L18.5,21.5"
+        android:strokeColor="#FFFFFF" android:strokeWidth="1.5"/>
+    <path android:fillColor="#388E3C" android:fillAlpha="0.35"
+        android:pathData="M21,22L37,22L37,23.5L21,23.5Z"/>
+    <!-- Check item 2 -->
+    <path android:fillColor="#388E3C"
+        android:pathData="M13,30.5A2.5,2.5 0,1,0 18,30.5A2.5,2.5 0,1,0 13,30.5Z"/>
+    <path android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF" android:strokeWidth="1.5"
+        android:pathData="M14.5,30.5L16,32L18.5,28.5"/>
+    <path android:fillColor="#388E3C" android:fillAlpha="0.35"
+        android:pathData="M21,29.5L37,29.5L37,31L21,31Z"/>
+    <!-- Check item 3 (unchecked) -->
+    <path android:fillColor="#00000000"
+        android:strokeColor="#388E3C" android:strokeWidth="1.5"
+        android:pathData="M13,38A2.5,2.5 0,1,0 18,38A2.5,2.5 0,1,0 13,38Z"/>
+    <path android:fillColor="#388E3C" android:fillAlpha="0.25"
+        android:pathData="M21,37L34,37L34,38.5L21,38.5Z"/>
+</vector>

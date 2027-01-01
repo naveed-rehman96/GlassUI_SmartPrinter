@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="@color/glass_pressed" xmlns:android="http://schemas.android.com/apk/res/android">
+<item>
+<shape android:shape="oval">
+    <gradient android:angle="315" android:startColor="@color/glass_accent_tint" android:endColor="@color/glass_accent_tint_end" android:type="linear" />
+    <stroke android:width="@dimen/glass_stroke" android:color="@color/glass_border_subtle" />
+</shape>
+</item>
+<item android:id="@android:id/mask">
+<shape android:shape="oval">
+    <solid android:color="@color/white" />
+</shape>
+</item>
+</ripple>

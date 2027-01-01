@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical">
+
+    <!-- Toolbar -->
+    <LinearLayout
+        style="@style/Widget.Glass.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="58dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_back"
+            android:contentDescription="@string/cd_back"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/ui_label_preview"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold"
+            android:textColor="@color/colorTextPrimary"
+            android:layout_marginStart="12dp" />
+
+        <TextView
+            android:stateListAnimator="@animator/glass_press"
+            android:id="@+id/btn_pick_all"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="@string/ui_pick_all"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="@dimen/text_small"
+            android:gravity="center"
+            android:paddingHorizontal="14dp"
+            android:background="@drawable/glass_button_primary" />
+    </LinearLayout>
+
+    <!-- Paper preview with label grid -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            style="@style/Widget.Glass.Toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_labels"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:overScrollMode="never" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom bar -->
+    <LinearLayout
+        style="@style/Widget.Glass.BottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="16dp">
+
+        <ProgressBar
+            android:id="@+id/progress_pdf"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:indeterminate="true"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:stateListAnimator="@animator/glass_press"
+            app:backgroundTint="@null"
+            android:id="@+id/btn_print_labels"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/glass_button_primary"
+            android:text="@string/ui_print_labels"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_subtitle"
+            android:textStyle="bold"
+            android:textAllCaps="false" />
+    </LinearLayout>
+
+
+</LinearLayout>

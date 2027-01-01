@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Paper tray input (top sheet going into printer) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.55"
+        android:pathData="M38,14 L82,14 Q85,14 85,17 L85,38 L35,38 L35,17 Q35,14 38,14 Z" />
+
+    <!-- Paper lines on input tray -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M43,22 L77,22 Q78,22 78,23 L78,24 Q78,25 77,25 L43,25 Q42,25 42,24 L42,23 Q42,22 43,22 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M43,29 L77,29 Q78,29 78,30 L78,31 Q78,32 77,32 L43,32 Q42,32 42,31 L42,30 Q42,29 43,29 Z" />
+
+    <!-- Printer body -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.92"
+        android:pathData="M18,38 L102,38 Q108,38 108,44 L108,74 Q108,80 102,80 L18,80 Q12,80 12,74 L12,44 Q12,38 18,38 Z" />
+
+    <!-- Printer top detail line (slot for paper) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.18"
+        android:pathData="M25,52 L95,52 Q96,52 96,53.5 L96,55 Q96,56 95,56 L25,56 Q24,56 24,55 L24,53.5 Q24,52 25,52 Z" />
+
+    <!-- Status LEDs -->
+    <!-- Green LED (active) -->
+    <path
+        android:fillColor="#69F0AE"
+        android:pathData="M80,60 A5,5 0,1,1 90,60 A5,5 0,1,1 80,60 Z" />
+    <!-- Dim LED -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.25"
+        android:pathData="M93,60 A3.5,3.5 0,1,1 100,60 A3.5,3.5 0,1,1 93,60 Z" />
+
+    <!-- WiFi symbol on body (left area) -->
+    <!-- WiFi arc 1 (outer) -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeAlpha="0.6"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"
+        android:pathData="M26,67 Q34,55 42,67" />
+    <!-- WiFi arc 2 (middle) -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeAlpha="0.85"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"
+        android:pathData="M29.5,67 Q34,59 38.5,67" />
+    <!-- WiFi dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M32,67 A2,2 0,1,1 36,67 A2,2 0,1,1 32,67 Z" />
+
+    <!-- Output paper (coming out the bottom) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.75"
+        android:pathData="M36,79 L84,79 L84,100 Q84,106 78,106 L42,106 Q36,106 36,100 Z" />
+
+    <!-- Printed lines on output paper -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.35"
+        android:pathData="M44,87 L76,87 Q77,87 77,88.5 L77,89.5 Q77,91 76,91 L44,91 Q43,91 43,89.5 L43,88.5 Q43,87 44,87 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.25"
+        android:pathData="M44,95 L68,95 Q69,95 69,96.5 L69,97.5 Q69,99 68,99 L44,99 Q43,99 43,97.5 L43,96.5 Q43,95 44,95 Z" />
+
+</vector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="60dp"
+    android:viewportWidth="100"
+    android:viewportHeight="75">
+
+    <!-- Rectangle label shape (landscape, rounded corners) -->
+    <path
+        android:pathData="M 15,10 L 85,10 A 10,10 0 0 1 95,20 L 95,55 A 10,10 0 0 1 85,65 L 15,65 A 10,10 0 0 1 5,55 L 5,20 A 10,10 0 0 1 15,10 Z"
+        android:fillColor="#1976D2"
+        android:strokeColor="#1976D2"
+        android:strokeWidth="4" />
+</vector>

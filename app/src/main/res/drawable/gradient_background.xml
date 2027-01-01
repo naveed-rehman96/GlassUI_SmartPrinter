@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colour for the glass to pick up: without it, translucent panes look like plain white cards. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="315" android:startColor="@color/glass_bg_start" android:centerColor="@color/glass_bg_center" android:endColor="@color/glass_bg_end" android:type="linear" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="radial" android:centerX="0.95" android:centerY="0.08" android:gradientRadius="75%" android:startColor="@color/glass_glow_primary" android:endColor="@color/glass_glow_clear" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="radial" android:centerX="0.0" android:centerY="0.42" android:gradientRadius="80%" android:startColor="@color/glass_glow_secondary" android:endColor="@color/glass_glow_secondary_clear" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="radial" android:centerX="1.0" android:centerY="0.66" android:gradientRadius="75%" android:startColor="@color/glass_glow_tertiary" android:endColor="@color/glass_glow_tertiary_clear" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="radial" android:centerX="0.1" android:centerY="0.98" android:gradientRadius="80%" android:startColor="@color/glass_glow_cyan" android:endColor="@color/glass_glow_cyan_clear" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Square setting: icon on top, name and current value below -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/glass_card_background"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="@drawable/glass_ripple_card"
+    android:minHeight="116dp"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:stateListAnimator="@animator/glass_press">
+
+    <FrameLayout
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/glass_icon_tile">
+
+        <ImageView
+            android:id="@+id/iv_settings_icon"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            android:scaleType="fitCenter"
+            app:tint="@color/colorPrimary" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tv_settings_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="@color/colorTextPrimary"
+        android:textSize="@dimen/text_body"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_settings_value"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="1dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/colorTextSecondary"
+        android:textSize="@dimen/text_caption"
+        android:visibility="gone" />
+</LinearLayout>

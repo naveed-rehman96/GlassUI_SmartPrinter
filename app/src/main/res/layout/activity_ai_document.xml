@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Toolbar -->
+        <LinearLayout
+            style="@style/Widget.Glass.Toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="58dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="8dp">
+
+            <ImageButton
+                android:id="@+id/btn_back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_back"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/cd_back"
+                android:padding="2dp" />
+
+            <TextView
+                android:id="@+id/tv_doc_type_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:text="@string/ui_ai_document"
+                android:textSize="@dimen/text_title"
+                android:textStyle="bold"
+                android:textColor="@color/colorTextPrimary" />
+
+        </LinearLayout>
+
+        <!-- Scrollable form + result -->
+        <ScrollView
+            android:id="@+id/scroll_content"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:overScrollMode="never"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingTop="20dp"
+                android:paddingBottom="20dp">
+
+                <!-- Subtitle -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ui_aidoc_subtitle"
+                    android:textSize="@dimen/text_small"
+                    android:textColor="@color/colorTextSecondary"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- ── FROM section header (letter types only) ── -->
+                <TextView
+                    android:id="@+id/tv_from_section_header"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/aidoc_from_section"
+                    android:textSize="@dimen/text_micro"
+                    android:textStyle="bold"
+                    android:textAllCaps="true"
+                    android:letterSpacing="0.1"
+                    android:textColor="@color/colorPrimary"
+                    android:paddingVertical="6dp"
+                    android:visibility="gone" />
+
+                <!-- Your Name (always visible) -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ui_your_name"
+                    android:textSize="@dimen/text_small"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextPrimary"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/et_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/ui_hint_eg_name"
+                    android:inputType="textPersonName|textCapWords"
+                    android:background="@drawable/glass_input_background"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="12dp"
+                    android:textSize="@dimen/text_body"
+                    android:textColor="@color/colorTextPrimary"
+                    android:textColorHint="@color/colorTextHint"
+                    android:layout_marginBottom="14dp" />
+
+                <!-- FROM extra fields: Address, Phone, Date (letter types only) -->
+                <LinearLayout
+                    android:id="@+id/group_from_extra"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/aidoc_label_your_address"
+                        android:textSize="@dimen/text_small"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary"
+                        android:layout_marginBottom="6dp" />
+
+                    <EditText
+                        android:id="@+id/et_from_address"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="@string/ui_hint_eg_address"
+                        android:inputType="textMultiLine|textCapSentences"
+                        android:gravity="top|start"
+                        android:minLines="2"
+                        android:background="@drawable/glass_input_background"
+                        android:paddingHorizontal="14dp"
+                        android:paddingVertical="12dp"
+                        android:textSize="@dimen/text_body"
+                        android:textColor="@color/colorTextPrimary"
+                        android:textColorHint="@color/colorTextHint"
+                        android:layout_marginBottom="14dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/aidoc_label_your_phone"
+                        android:textSize="@dimen/text_small"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary"
+                        android:layout_marginBottom="6dp" />
+
+                    <EditText
+                        android:id="@+id/et_from_phone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="@string/ui_hint_eg_phone"
+                        android:inputType="phone"
+                        android:background="@drawable/glass_input_background"
+                        android:paddingHorizontal="14dp"
+                        android:paddingVertical="12dp"
+                        android:textSize="@dimen/text_body"
+                        android:textColor="@color/colorTextPrimary"
+                        android:textColorHint="@color/colorTextHint"
+                        android:layout_marginBottom="14dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/aidoc_label_date"
+                        android:textSize="@dimen/text_small"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary"
+                        android:layout_marginBottom="6dp" />
+
+                    <EditText
+                        android:id="@+id/et_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:background="@drawable/glass_input_background"
+                        android:paddingHorizontal="14dp"
+                        android:paddingVertical="12dp"
+                        android:textSize="@dimen/text_body"
+                        android:textColor="@color/colorTextPrimary"
+                        android:textColorHint="@color/colorTextHint"
+                        android:layout_marginBottom="20dp" />
+
+                </LinearLayout>
+
+                <!-- ── TO section (letter types only) ── -->
+                <LinearLayout
+                    android:id="@+id/group_to_section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/aidoc_to_section"
+                        android:textSize="@dimen/text_micro"
+                        android:textStyle="bold"
+                        android:textAllCaps="true"
+                        android:letterSpacing="0.1"
+                        android:textColor="@color/colorPrimary"
+                        android:paddingVertical="6dp"
+                        android:layout_marginBottom="8dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/aidoc_label_recipient_name"
+                        android:textSize="@dimen/text_small"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary"
+                        android:layout_marginBottom="6dp" />
+
+                    <EditText
+                        android:id="@+id/et_to_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="@string/ui_hint_eg_recipient"
+                        android:inputType="textCapWords"
+                        android:background="@drawable/glass_input_background"
+                        android:paddingHorizontal="14dp"
+                        android:paddingVertical="12dp"
+                        android:textSize="@dimen/text_body"
+                        android:textColor="@color/colorTextPrimary"
+                        android:textColorHint="@color/colorTextHint"
+                        android:layout_marginBottom="14dp" />
+
+                </LinearLayout>
+
+                <!-- Company / Recipient (always visible, label changes) -->
+                <TextView
+                    android:id="@+id/tv_company_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/aidoc_label_company_recipient"
+                    android:textSize="@dimen/text_small"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextPrimary"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/et_company"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/ui_hint_eg_company"
+                    android:inputType="textCapWords"
+                    android:background="@drawable/glass_input_background"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="12dp"
+                    android:textSize="@dimen/text_body"
+                    android:textColor="@color/colorTextPrimary"
+                    android:textColorHint="@color/colorTextHint"
+                    android:layout_marginBottom="14dp" />
+
+                <!-- Recipient address + content divider (letter types only) -->
+                <LinearLayout
+                    android:id="@+id/group_to_address"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/aidoc_label_recipient_address"
+                        android:textSize="@dimen/text_small"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary"
+                        android:layout_marginBottom="6dp" />
+
+                    <EditText
+                        android:id="@+id/et_to_address"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="@string/ui_hint_eg_company_address"
+                        android:inputType="textMultiLine|textCapSentences"
+                        android:gravity="top|start"
+                        android:minLines="2"
+                        android:background="@drawable/glass_input_background"
+                        android:paddingHorizontal="14dp"
+                        android:paddingVertical="12dp"
+                        android:textSize="@dimen/text_body"
+                        android:textColor="@color/colorTextPrimary"
+                        android:textColorHint="@color/colorTextHint"
+                        android:layout_marginBottom="16dp" />
+
+                    <!-- Visual separator before content fields -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/colorBorder"
+                        android:layout_marginBottom="16dp" />
+
+                </LinearLayout>
+
+                <!-- Position / Title / Subject (always visible, label changes) -->
+                <TextView
+                    android:id="@+id/tv_position_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ui_aidoc_position"
+                    android:textSize="@dimen/text_small"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextPrimary"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/et_position"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/ui_hint_eg_role"
+                    android:inputType="textCapWords"
+                    android:background="@drawable/glass_input_background"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="12dp"
+                    android:textSize="@dimen/text_body"
+                    android:textColor="@color/colorTextPrimary"
+                    android:textColorHint="@color/colorTextHint"
+                    android:layout_marginBottom="14dp" />
+
+                <!-- Key Points -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ui_quiz_key_points"
+                    android:textSize="@dimen/text_small"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextPrimary"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/et_details"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:hint="@string/ui_hint_ai_background"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:gravity="top|start"
+                    android:background="@drawable/glass_input_background"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="12dp"
+                    android:textSize="@dimen/text_body"
+                    android:textColor="@color/colorTextPrimary"
+                    android:textColorHint="@color/colorTextHint"
+                    android:layout_marginBottom="20dp" />
+
+                <!-- Result section (hidden initially) -->
+                <View
+                    android:id="@+id/divider_result"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/colorBorder"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginBottom="16dp"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tv_result_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/generated_document"
+                    android:textSize="@dimen/text_body"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextPrimary"
+                    android:layout_marginBottom="10dp"
+                    android:visibility="gone" />
+
+                <EditText
+                    android:id="@+id/tv_result"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/glass_card_background"
+                    android:padding="14dp"
+                    android:textSize="@dimen/text_small"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:gravity="top|start"
+                    android:textColor="@color/colorTextPrimary"
+                    android:lineSpacingMultiplier="1.4"
+                    android:layout_marginBottom="16dp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:stateListAnimator="@animator/glass_press"
+                    app:backgroundTint="@null"
+                    android:id="@+id/btn_save_pdf"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:background="@drawable/glass_button_primary"
+                    android:text="@string/save_as_pdf"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/text_body_large"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Generate button (moved to bottom) -->
+        <LinearLayout
+            style="@style/Widget.Glass.BottomBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="12dp">
+
+            <Button
+                android:stateListAnimator="@animator/glass_press"
+                app:backgroundTint="@null"
+                android:id="@+id/btnGenerate"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/glass_button_primary"
+                android:text="@string/generate_with_ai"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_body_large"
+                android:textStyle="bold"
+                android:textAllCaps="false" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Progress overlay -->
+    <FrameLayout
+        android:id="@+id/layout_progress"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorScrim"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/glass_card_background"
+            android:padding="24dp">
+
+            <ProgressBar
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:indeterminateTint="@color/colorPrimary" />
+
+            <TextView
+                android:id="@+id/tv_progress_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/generating"
+                android:textSize="@dimen/text_small"
+                android:textColor="@color/colorTextPrimary"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+    </FrameLayout>
+
+</FrameLayout>

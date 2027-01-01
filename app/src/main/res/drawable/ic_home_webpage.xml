@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Background: Deep Purple -->
+    <path android:fillColor="#7B1FA2"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Browser window -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M5,12L43,12Q45,12 45,14L45,38Q45,40 43,40L5,40Q3,40 3,38L3,14Q3,12 5,12Z"/>
+    <!-- Top chrome bar tint -->
+    <path android:fillColor="#7B1FA2" android:fillAlpha="0.12"
+        android:pathData="M3,14Q3,12 5,12L43,12Q45,12 45,14L45,22L3,22Z"/>
+    <!-- Traffic-light dots -->
+    <path android:fillColor="#F44336"
+        android:pathData="M7,17A2,2 0,1,0 11,17A2,2 0,1,0 7,17Z"/>
+    <path android:fillColor="#FFCA28"
+        android:pathData="M12,17A2,2 0,1,0 16,17A2,2 0,1,0 12,17Z"/>
+    <path android:fillColor="#66BB6A"
+        android:pathData="M17,17A2,2 0,1,0 21,17A2,2 0,1,0 17,17Z"/>
+    <!-- URL bar -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M23,14Q23,13 24,13L43,13Q44,13 44,14L44,20Q44,21 43,21L24,21Q23,21 23,20Z"/>
+    <!-- Content image placeholder -->
+    <path android:fillColor="#7B1FA2" android:fillAlpha="0.1"
+        android:pathData="M5,24L19,24L19,38L5,38Z"/>
+    <!-- Content lines -->
+    <path android:fillColor="#7B1FA2" android:fillAlpha="0.22"
+        android:pathData="M21,24L43,24L43,25.5L21,25.5Z"/>
+    <path android:fillColor="#7B1FA2" android:fillAlpha="0.16"
+        android:pathData="M21,28L43,28L43,29.5L21,29.5Z"/>
+    <path android:fillColor="#7B1FA2" android:fillAlpha="0.16"
+        android:pathData="M21,32L43,32L43,33.5L21,33.5Z"/>
+    <path android:fillColor="#7B1FA2" android:fillAlpha="0.1"
+        android:pathData="M21,36L35,36L35,37.5L21,37.5Z"/>
+</vector>

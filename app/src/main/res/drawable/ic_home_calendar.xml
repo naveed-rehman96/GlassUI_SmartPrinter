@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Background: Red -->
+    <path android:fillColor="#F44336"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Calendar frame -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M8,14L40,14Q42,14 42,16L42,40Q42,42 40,42L8,42Q6,42 6,40L6,16Q6,14 8,14Z"/>
+    <!-- Header bar (red stripe) -->
+    <path android:fillColor="#F44336"
+        android:pathData="M6,16Q6,14 8,14L40,14Q42,14 42,16L42,23L6,23Z"/>
+    <!-- Ring hooks -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M15,10L17.5,10L17.5,16L15,16Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30.5,10L33,10L33,16L30.5,16Z"/>
+    <!-- Day dots row 1 -->
+    <path android:fillColor="#F44336" android:fillAlpha="0.35"
+        android:pathData="M10,27A2,2 0,1,0 14,27A2,2 0,1,0 10,27Z"/>
+    <path android:fillColor="#F44336" android:fillAlpha="0.35"
+        android:pathData="M17,27A2,2 0,1,0 21,27A2,2 0,1,0 17,27Z"/>
+    <!-- Today highlight circle -->
+    <path android:fillColor="#F44336"
+        android:pathData="M22,27A3,3 0,1,0 28,27A3,3 0,1,0 22,27Z"/>
+    <!-- Today number -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M23.5,25.5L25.5,25.5L25.5,28.5L23.5,28.5Z"/>
+    <!-- More day dots -->
+    <path android:fillColor="#F44336" android:fillAlpha="0.35"
+        android:pathData="M31,27A2,2 0,1,0 35,27A2,2 0,1,0 31,27Z"/>
+    <path android:fillColor="#F44336" android:fillAlpha="0.35"
+        android:pathData="M38,27A2,2 0,1,0 42,27A2,2 0,1,0 38,27Z"/>
+    <!-- Row 2 dots -->
+    <path android:fillColor="#F44336" android:fillAlpha="0.25"
+        android:pathData="M10,34A2,2 0,1,0 14,34A2,2 0,1,0 10,34Z"/>
+    <path android:fillColor="#F44336" android:fillAlpha="0.25"
+        android:pathData="M17,34A2,2 0,1,0 21,34A2,2 0,1,0 17,34Z"/>
+    <path android:fillColor="#F44336" android:fillAlpha="0.25"
+        android:pathData="M24,34A2,2 0,1,0 28,34A2,2 0,1,0 24,34Z"/>
+    <path android:fillColor="#F44336" android:fillAlpha="0.25"
+        android:pathData="M31,34A2,2 0,1,0 35,34A2,2 0,1,0 31,34Z"/>
+</vector>

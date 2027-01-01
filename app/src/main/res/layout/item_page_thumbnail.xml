@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_page_thumb"
+        android:padding="4dp">
+
+        <ImageView
+            android:id="@+id/img_page_thumb"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:scaleType="fitCenter"
+            android:background="@color/colorSurfaceVariant"
+            android:contentDescription="@string/ui_cd_page" />
+
+        <TextView
+            android:id="@+id/tv_page_number"
+            android:layout_width="match_parent"
+            android:layout_height="24dp"
+            android:gravity="center"
+            android:textSize="@dimen/text_caption"
+            android:textColor="@color/editor_text"
+            android:background="@color/editor_overlay"
+            android:text="1" />
+    </LinearLayout>
+
+    <!-- Delete badge (X button) -->
+    <ImageView
+        android:id="@+id/btn_delete_page"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="2dp"
+        android:padding="4dp"
+        android:background="@drawable/bg_circle_red"
+        android:src="@drawable/ic_close"
+        android:contentDescription="@string/ui_cd_delete_page" />
+
+    <!-- Deleted overlay -->
+    <View
+        android:id="@+id/overlay_deleted"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/editor_delete_overlay"
+        android:visibility="gone" />
+
+</FrameLayout>

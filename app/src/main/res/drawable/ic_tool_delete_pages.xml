@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#B71C1C"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Page -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M11,9L27,9L35,17L35,39Q35,40 34,40L12,40Q11,40 11,39Z"/>
+    <path android:fillColor="#B71C1C"
+        android:pathData="M27,9L35,17L27,17Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.3"
+        android:pathData="M27,9L27,17L35,17Z"/>
+    <!-- Trash can lid -->
+    <path android:fillColor="#B71C1C"
+        android:pathData="M14,24L32,24L32,26.5L14,26.5Z"/>
+    <!-- Lid handle -->
+    <path android:fillColor="#B71C1C"
+        android:pathData="M19,21L29,21L29,24L19,24Z"/>
+    <!-- Trash can body -->
+    <path android:fillColor="#B71C1C"
+        android:pathData="M16,26.5L30,26.5L30,38L16,38Z"/>
+    <!-- Inner delete bars (white stripes) -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M19.5,28.5L21,28.5L21,36L19.5,36ZM23,28.5L24.5,28.5L24.5,36L23,36ZM26.5,28.5L28,28.5L28,36L26.5,36Z"/>
+</vector>

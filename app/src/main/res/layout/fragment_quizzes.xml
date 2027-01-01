@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:overScrollMode="never">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- AI Feature Banner -->
+                <com.google.android.material.card.MaterialCardView
+                    app:cardElevation="0dp"
+                    android:id="@+id/quizeProMCV"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="24dp"
+                    app:cardCornerRadius="@dimen/radius_card"
+                    app:cardBackgroundColor="@color/glass_primary_start"
+                    app:strokeWidth="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="18dp"
+                        android:gravity="center_vertical">
+
+                        <LinearLayout
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:gravity="center"
+                            android:background="@drawable/bg_white_alpha_circle"
+                            android:layout_marginEnd="14dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="✨"
+                                android:textSize="@dimen/text_headline" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/ai_quiz_generator_title"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/text_subtitle"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/ai_quiz_generator_subtitle"
+                                android:textColor="@color/glass_on_accent_muted"
+                                android:textSize="@dimen/text_caption"
+                                android:layout_marginTop="3dp" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/ai_badge"
+                            android:textColor="@color/colorPrimary"
+                            android:textSize="@dimen/text_micro"
+                            android:textStyle="bold"
+                            android:paddingHorizontal="10dp"
+                            android:paddingVertical="4dp"
+                            android:background="@drawable/glass_card_background"
+                            android:layout_marginStart="8dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Custom Topic Section -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/custom_topic_title"
+                    android:textSize="@dimen/text_subtitle"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextPrimary"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/custom_topic_subtitle"
+                    android:textSize="@dimen/text_caption"
+                    android:textColor="@color/colorTextSecondary"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- Input row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_custom_topic"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="10dp"
+                        style="@style/Widget.Glass.TextInputLayout"
+                        android:hint="@string/custom_topic_hint">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_custom_topic"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="textCapSentences"
+                            android:imeOptions="actionDone"
+                            android:maxLines="1" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <Button
+                        android:stateListAnimator="@animator/glass_press"
+                        app:backgroundTint="@null"
+                        android:id="@+id/btn_add_topic"
+                        android:layout_width="wrap_content"
+                        android:layout_height="52dp"
+                        android:background="@drawable/glass_button_primary"
+                        android:text="@string/btn_add"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/text_body"
+                        android:textStyle="bold"
+                        android:textAllCaps="false" />
+                </LinearLayout>
+
+                <!-- Dynamic custom chips -->
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chip_group_custom"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" />
+
+
+                <!-- Select Topics -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/select_topics"
+                    android:textSize="@dimen/text_subtitle"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextPrimary"
+                    android:layout_marginBottom="12dp"
+                    android:layout_marginTop="8dp"/>
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chip_group_topics"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:chipSpacingHorizontal="4dp"
+                    app:chipSpacingVertical="4dp">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_general"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_general_knowledge"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_science"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_science"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_history"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_history"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_geography"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_geography"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_technology"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_technology"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_literature"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_literature"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_food"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_food_drink"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_tv_shows"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_movies"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_movies"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_music"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_music"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_sports"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_sports"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_pop_culture"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_pop_culture"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_travel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_travel"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_math"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_mathematics"
+                        style="@style/SmallFilterChip" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_animals"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/topic_animals"
+                        style="@style/SmallFilterChip" />
+                </com.google.android.material.chip.ChipGroup>
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/colorBorder" />
+
+
+
+                <!-- Number of Questions -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/total_questions"
+                    android:textSize="@dimen/text_subtitle"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextPrimary"
+                    android:gravity="center"
+                    android:layout_marginBottom="12dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="56dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <Button
+                        android:id="@+id/btn_decrease"
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:text="-"
+                        android:textSize="@dimen/text_headline"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary"
+                        android:background="@drawable/glass_chip_unselected"
+                        app:backgroundTint="@null"
+                        android:stateListAnimator="@null"
+                        android:textAllCaps="false" />
+
+                    <TextView
+                        android:id="@+id/tv_question_count"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:text="10"
+                        android:textSize="@dimen/text_title_large"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary"
+                        android:gravity="center"
+                        android:background="@drawable/glass_chip_unselected"
+                        android:layout_marginHorizontal="8dp" />
+
+                    <Button
+                        android:stateListAnimator="@animator/glass_press"
+                        app:backgroundTint="@null"
+                        android:id="@+id/btn_increase"
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:text="+"
+                        android:textSize="@dimen/text_headline"
+                        android:textStyle="bold"
+                        android:textColor="@color/white"
+                        android:background="@drawable/glass_button_primary"
+                        android:textAllCaps="false" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Bottom Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="16dp">
+
+            <Button
+                android:stateListAnimator="@animator/glass_press"
+                app:backgroundTint="@null"
+                android:id="@+id/btn_generate_ai"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:background="@drawable/glass_button_primary"
+                android:text="@string/generate_with_ai"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_subtitle"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tv_ai_remaining"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="3 of 3 remaining today"
+                android:textSize="@dimen/text_caption"
+                android:textColor="@color/colorSuccess"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/btn_create_quiz"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/glass_chip_unselected"
+                app:backgroundTint="@null"
+                android:text="@string/use_local_library"
+                android:textColor="@color/colorTextPrimary"
+                android:textSize="@dimen/text_body_large"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:stateListAnimator="@null" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- AI Loading Overlay -->
+    <LinearLayout
+        android:id="@+id/layout_ai_loading"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@color/colorScrim"
+        android:visibility="gone">
+
+        <com.google.android.material.card.MaterialCardView
+            app:cardElevation="0dp"
+            android:layout_width="290dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/radius_card"
+            app:cardBackgroundColor="@color/glass_surface_strong"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:paddingTop="32dp"
+                android:paddingBottom="28dp"
+                android:paddingHorizontal="24dp">
+
+                <ProgressBar
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:indeterminate="true"
+                    android:indeterminateTint="@color/colorPrimary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ai_generating_title"
+                    android:textSize="@dimen/text_title"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextPrimary"
+                    android:layout_marginTop="20dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ai_generating_subtitle"
+                    android:textSize="@dimen/text_small"
+                    android:textColor="@color/colorTextSecondary"
+                    android:gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:lineSpacingExtra="3dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+
+</FrameLayout>

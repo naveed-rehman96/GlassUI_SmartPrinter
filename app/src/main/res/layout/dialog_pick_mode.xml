@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/glass_dialog_background"
+    android:paddingHorizontal="20dp"
+    android:paddingTop="28dp"
+    android:paddingBottom="8dp">
+
+    <!-- Header icon -->
+    <FrameLayout
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/glass_accent_circle"
+        android:layout_marginBottom="14dp">
+        <ImageView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_gallery"
+            app:tint="@color/white"
+            android:contentDescription="@string/ui_fill_labels" />
+    </FrameLayout>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ui_fill_labels"
+        android:textSize="@dimen/text_title"
+        android:textStyle="bold"
+        android:textColor="@color/colorTextPrimary"
+        android:gravity="center"
+        android:layout_marginBottom="6dp" />
+
+    <!-- Subtitle -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ui_label_fill_subtitle"
+        android:textSize="@dimen/text_small"
+        android:textColor="@color/colorTextSecondary"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Option cards row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp">
+
+        <!-- Same Image -->
+        <LinearLayout
+            android:id="@+id/card_same_image"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="16dp"
+            android:background="@drawable/glass_option_row"
+            android:layout_marginEnd="8dp">
+
+            <FrameLayout
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/glass_accent_circle"
+                android:layout_marginBottom="10dp">
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_gallery"
+                    app:tint="@color/white"
+                    android:contentDescription="@string/ui_label_mode_same" />
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ui_label_mode_same"
+                android:textSize="@dimen/text_small"
+                android:textStyle="bold"
+                android:textColor="@color/colorTextPrimary"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ui_label_mode_one"
+                android:textSize="@dimen/text_micro"
+                android:textColor="@color/colorTextSecondary"
+                android:gravity="center"
+                android:layout_marginTop="3dp" />
+
+        </LinearLayout>
+
+        <!-- Different Images -->
+        <LinearLayout
+            android:id="@+id/card_different_images"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="16dp"
+            android:background="@drawable/glass_option_row"
+            android:layout_marginStart="8dp">
+
+            <FrameLayout
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/glass_accent_circle"
+                android:layout_marginBottom="10dp">
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_scan"
+                    app:tint="@color/white"
+                    android:contentDescription="@string/ui_label_mode_different" />
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ui_label_mode_different"
+                android:textSize="@dimen/text_small"
+                android:textStyle="bold"
+                android:textColor="@color/colorTextPrimary"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ui_label_mode_unique"
+                android:textSize="@dimen/text_micro"
+                android:textColor="@color/colorTextSecondary"
+                android:gravity="center"
+                android:layout_marginTop="3dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/colorSurfaceVariant" />
+
+    <!-- Cancel -->
+    <TextView
+        android:id="@+id/btn_dialog_cancel"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="@string/btn_cancel"
+        android:textSize="@dimen/text_body_large"
+        android:textColor="@color/colorTextSecondary"
+        android:gravity="center"
+        android:background="?attr/selectableItemBackground" />
+
+</LinearLayout>

@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/editor_background">
+
+    <!-- ── Top bar ── -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:background="@color/editor_surface_solid">
+
+        <ImageButton
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_back"
+            android:contentDescription="@string/cd_back"
+            android:padding="12dp"
+            app:tint="@color/editor_text" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/edit_page_title"
+            android:textColor="@color/editor_text"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <Button
+            android:id="@+id/btn_done"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="@string/edit_page_done"
+            android:textColor="@color/editor_text"
+            android:backgroundTint="@color/colorPrimaryDark"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:textSize="@dimen/text_small"
+            style="@style/Widget.App.Button" />
+
+    </LinearLayout>
+
+    <!-- ── Image / editor area ── -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/editor_background">
+
+        <!-- Rotate & Filter mode: simple preview -->
+        <ImageView
+            android:id="@+id/iv_preview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:visibility="gone"
+            android:importantForAccessibility="no" />
+
+        <!-- Crop mode: interactive quad editor -->
+        <com.glassprint.scanner.app.presentation.scanner.customViews.CropAdjustView
+            android:id="@+id/crop_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+        <!-- Crop-mode apply button — floats at the bottom of the image area -->
+        <Button
+            android:id="@+id/btn_apply_crop"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="12dp"
+            android:text="@string/edit_apply_crop"
+            android:textColor="@color/editor_text"
+            android:backgroundTint="@color/colorPrimaryDark"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:visibility="gone"
+            style="@style/Widget.App.Button" />
+
+        <!-- Spinner shown during heavy processing -->
+        <ProgressBar
+            android:id="@+id/progress"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+    <!-- ── Rotate controls (visible only in Rotate mode) ── -->
+    <LinearLayout
+        android:id="@+id/ll_rotate_controls"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@color/editor_surface_solid"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/btn_rotate_ccw"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="8dp"
+            android:text="@string/edit_rotate_ccw"
+            android:textColor="@color/editor_text"
+            style="@style/Widget.Glass.Button.Outlined" />
+
+        <Button
+            android:id="@+id/btn_rotate_cw"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="16dp"
+            android:text="@string/edit_rotate_cw"
+            android:textColor="@color/editor_text"
+            style="@style/Widget.Glass.Button.Outlined" />
+
+    </LinearLayout>
+
+    <!-- ── Filter controls (visible only in Filter mode) ── -->
+    <LinearLayout
+        android:id="@+id/ll_filter_controls"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@color/editor_surface_solid"
+        android:visibility="gone">
+
+        <HorizontalScrollView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:fillViewport="false"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/ll_filter_chips"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingStart="12dp"
+                android:paddingEnd="4dp" />
+
+        </HorizontalScrollView>
+
+        <Button
+            android:id="@+id/btn_apply_filter"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginEnd="12dp"
+            android:text="@string/edit_apply_filter"
+            android:textColor="@color/editor_text"
+            android:backgroundTint="@color/colorPrimaryDark"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            style="@style/Widget.App.Button" />
+
+    </LinearLayout>
+
+    <!-- ── Bottom tab bar ── -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="58dp"
+        android:orientation="horizontal"
+        android:background="@color/editor_surface_solid">
+
+        <TextView
+            android:id="@+id/tab_crop"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/edit_tab_crop"
+            android:gravity="center"
+            android:textColor="@color/editor_text"
+            android:textSize="@dimen/text_small"
+            android:textStyle="bold"
+            android:background="?attr/selectableItemBackground" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center_vertical"
+            android:background="@color/editor_border" />
+
+        <TextView
+            android:id="@+id/tab_rotate"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/edit_tab_rotate"
+            android:gravity="center"
+            android:textColor="@color/editor_text_muted"
+            android:textSize="@dimen/text_small"
+            android:background="?attr/selectableItemBackground" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center_vertical"
+            android:background="@color/editor_border" />
+
+        <TextView
+            android:id="@+id/tab_filter"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/edit_tab_filter"
+            android:gravity="center"
+            android:textColor="@color/editor_text_muted"
+            android:textSize="@dimen/text_small"
+            android:background="?attr/selectableItemBackground" />
+
+    </LinearLayout>
+
+</LinearLayout>

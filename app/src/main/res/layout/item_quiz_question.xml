@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="20dp">
+
+    <!-- Question header row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="6dp">
+
+        <TextView
+            android:id="@+id/tv_question_number"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Question 1"
+            android:textSize="@dimen/text_body"
+            android:textStyle="bold"
+            android:textColor="@color/colorTextPrimary" />
+
+        <TextView
+            android:id="@+id/tv_question_category"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ui_category"
+            android:textSize="@dimen/text_caption"
+            android:textColor="@color/colorTextSecondary" />
+    </LinearLayout>
+
+    <!-- Question card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/glass_card_background"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_question_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Question text"
+            android:textSize="@dimen/text_body"
+            android:textStyle="bold"
+            android:textColor="@color/colorTextPrimary" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/colorDivider"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Option A -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <TextView
+                android:id="@+id/tv_option_a_label"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:text="A"
+                android:gravity="center"
+                android:textSize="@dimen/text_small"
+                android:textStyle="bold"
+                android:textColor="@color/colorTextSecondary"
+                android:background="@drawable/glass_icon_button" />
+            <TextView
+                android:id="@+id/tv_option_a_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Option A"
+                android:textSize="@dimen/text_small"
+                android:textColor="@color/colorTextPrimary"
+                android:layout_marginStart="12dp" />
+        </LinearLayout>
+
+        <!-- Option B -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <TextView
+                android:id="@+id/tv_option_b_label"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:text="B"
+                android:gravity="center"
+                android:textSize="@dimen/text_small"
+                android:textStyle="bold"
+                android:textColor="@color/colorTextSecondary"
+                android:background="@drawable/glass_icon_button" />
+            <TextView
+                android:id="@+id/tv_option_b_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Option B"
+                android:textSize="@dimen/text_small"
+                android:textColor="@color/colorTextPrimary"
+                android:layout_marginStart="12dp" />
+        </LinearLayout>
+
+        <!-- Option C -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <TextView
+                android:id="@+id/tv_option_c_label"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:text="C"
+                android:gravity="center"
+                android:textSize="@dimen/text_small"
+                android:textStyle="bold"
+                android:textColor="@color/colorTextSecondary"
+                android:background="@drawable/glass_icon_button" />
+            <TextView
+                android:id="@+id/tv_option_c_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Option C"
+                android:textSize="@dimen/text_small"
+                android:textColor="@color/colorTextPrimary"
+                android:layout_marginStart="12dp" />
+        </LinearLayout>
+
+        <!-- Option D -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <TextView
+                android:id="@+id/tv_option_d_label"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:text="D"
+                android:gravity="center"
+                android:textSize="@dimen/text_small"
+                android:textStyle="bold"
+                android:textColor="@color/colorTextSecondary"
+                android:background="@drawable/glass_icon_button" />
+            <TextView
+                android:id="@+id/tv_option_d_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Option D"
+                android:textSize="@dimen/text_small"
+                android:textColor="@color/colorTextPrimary"
+                android:layout_marginStart="12dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

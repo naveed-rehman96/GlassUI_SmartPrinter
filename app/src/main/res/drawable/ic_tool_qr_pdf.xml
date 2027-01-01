@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#37474F"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Top-left finder pattern outer -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M10,10L20,10L20,20L10,20ZM12,12L18,12L18,18L12,18Z"/>
+    <path android:fillColor="#37474F"
+        android:pathData="M12,12L18,12L18,18L12,18Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M14,14L16,14L16,16L14,16Z"/>
+    <!-- Top-right finder pattern -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M28,10L38,10L38,20L28,20ZM30,12L36,12L36,18L30,18Z"/>
+    <path android:fillColor="#37474F"
+        android:pathData="M30,12L36,12L36,18L30,18Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M32,14L34,14L34,16L32,16Z"/>
+    <!-- Bottom-left finder pattern -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M10,28L20,28L20,38L10,38ZM12,30L18,30L18,36L12,36Z"/>
+    <path android:fillColor="#37474F"
+        android:pathData="M12,30L18,30L18,36L12,36Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M14,32L16,32L16,34L14,34Z"/>
+    <!-- Data dots (bottom-right quadrant) -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M22,28L24,28L24,30L22,30ZM25,28L27,28L27,30L25,30ZM28,25L30,25L30,27L28,27ZM22,31L24,31L24,33L22,33ZM28,31L30,31L30,33L28,33ZM31,28L33,28L33,30L31,30ZM25,34L27,34L27,36L25,36ZM31,22L33,22L33,24L31,24ZM22,22L24,22L24,24L22,24Z"/>
+</vector>

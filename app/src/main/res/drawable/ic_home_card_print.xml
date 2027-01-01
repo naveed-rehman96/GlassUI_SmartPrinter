@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Background: Deep Blue -->
+    <path android:fillColor="#1565C0"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- ID Card body -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M6,15Q6,13 8,13L40,13Q42,13 42,15L42,33Q42,35 40,35L8,35Q6,35 6,33Z"/>
+    <!-- Card stripe at top -->
+    <path android:fillColor="#1565C0" android:fillAlpha="0.25"
+        android:pathData="M6,15L42,15L42,20L6,20Z"/>
+    <!-- Photo placeholder -->
+    <path android:fillColor="#90CAF9"
+        android:pathData="M10,22Q10,21 11,21L17,21Q18,21 18,22L18,31Q18,32 17,32L11,32Q10,32 10,31Z"/>
+    <!-- Person silhouette in photo -->
+    <path android:fillColor="#1565C0" android:fillAlpha="0.5"
+        android:pathData="M14,23.5A1.5,1.5,0,1,1,14,26.5A1.5,1.5,0,1,1,14,23.5Z"/>
+    <path android:fillColor="#1565C0" android:fillAlpha="0.5"
+        android:pathData="M11,31Q11,28 14,28Q17,28 17,31Z"/>
+    <!-- Name line -->
+    <path android:fillColor="#1565C0" android:fillAlpha="0.35"
+        android:pathData="M21,22L38,22L38,23.5L21,23.5Z"/>
+    <!-- Detail lines -->
+    <path android:fillColor="#1565C0" android:fillAlpha="0.25"
+        android:pathData="M21,26L36,26L36,27.2L21,27.2Z"/>
+    <path android:fillColor="#1565C0" android:fillAlpha="0.25"
+        android:pathData="M21,29L33,29L33,30.2L21,30.2Z"/>
+    <!-- Second card shadow (stacked effect) -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.3"
+        android:pathData="M8,36L40,36L40,37L8,37Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.15"
+        android:pathData="M10,37L38,37L38,38L10,38Z"/>
+</vector>

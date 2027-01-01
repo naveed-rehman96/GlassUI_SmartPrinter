@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Glassmorphism colour tokens. Light values live in values/, dark values in values-night/. -->
+<resources>
+
+    <!-- Background gradient and glow -->
+    <color name="glass_bg_start">#DCE9FF</color>
+    <color name="glass_bg_center">#CFDDFF</color>
+    <color name="glass_bg_end">#DDD3FF</color>
+    <color name="glass_glow_primary">#9938A3FF</color>
+    <color name="glass_glow_secondary">#8C9B6BFF</color>
+    <color name="glass_glow_clear">#0038A3FF</color>
+
+    <!-- Frosted surfaces, lightest to heaviest -->
+    <color name="glass_surface">#73FFFFFF</color>
+    <color name="glass_surface_sheen">#99FFFFFF</color>
+    <color name="glass_surface_subtle">#4DFFFFFF</color>
+    <color name="glass_cell">#40FFFFFF</color>
+    <color name="glass_cell_border">#80FFFFFF</color>
+    <color name="glass_surface_strong">#F5F8FBFF</color>
+    <color name="glass_bar">#59FFFFFF</color>
+    <color name="glass_bar_fallback">#FAFBFDFF</color>
+    <color name="glass_ripple_light">#40FFFFFF</color>
+    <color name="glass_pressed">#1F2563EB</color>
+
+    <!-- Borders and shadows -->
+    <color name="glass_border">#FFFFFFFF</color>
+    <color name="glass_border_subtle">#80FFFFFF</color>
+    <color name="glass_edge">#1F3B5BA9</color>
+    <color name="glass_shadow">#33304B9A</color>
+
+    <!-- Accent tints -->
+    <color name="glass_accent_tint">#A6DCE8FF</color>
+    <color name="glass_accent_tint_end">#A6E0D8FF</color>
+    <color name="glass_selected">#99DCE8FF</color>
+    <color name="glass_selected_border">#2563EB</color>
+    <color name="glass_input">#80FFFFFF</color>
+    <color name="glass_input_border">#B3FFFFFF</color>
+    <color name="glass_disabled">#99CBD5E8</color>
+    <color name="glass_on_disabled">#64748B</color>
+
+    <!-- Gradients on filled controls: dark enough for white labels in both themes -->
+    <color name="glass_primary_start">#2563EB</color>
+    <color name="glass_primary_end">#5B5BEA</color>
+    <color name="glass_premium_start">#4F46E5</color>
+    <color name="glass_premium_end">#8B3DE0</color>
+    <color name="glass_danger_start">#DC2626</color>
+    <color name="glass_danger_end">#C2255C</color>
+    <color name="glass_on_accent">#FFFFFF</color>
+    <color name="glass_on_accent_muted">#E0FFFFFF</color>
+
+    <!-- Category accents -->
+    <color name="accent_blue">#1D5FD6</color>
+    <color name="accent_teal">#0F766E</color>
+    <color name="accent_orange">#B8450B</color>
+    <color name="accent_violet">#7C3AED</color>
+    <color name="accent_green">#15803D</color>
+    <color name="accent_blue_tint">#1F2563EB</color>
+    <color name="accent_teal_tint">#1F0F766E</color>
+    <color name="accent_orange_tint">#1FC2410C</color>
+    <color name="accent_violet_tint">#1F7C3AED</color>
+    <color name="accent_green_tint">#1F15803D</color>
+
+    <!-- Brand splash (white artwork and text in both themes) -->
+    <color name="splash_top">#4C8DF6</color>
+    <color name="splash_upper">#3B63E6</color>
+    <color name="splash_lower">#4338CA</color>
+    <color name="splash_bottom">#312E81</color>
+
+    <!-- Always-dark camera and image editor chrome -->
+    <color name="editor_background">#0B1024</color>
+    <color name="editor_surface">#CC1B2340</color>
+    <color name="editor_surface_solid">#161D3A</color>
+    <color name="editor_border">#33FFFFFF</color>
+    <color name="editor_text">#F8FAFC</color>
+    <color name="editor_text_muted">#B3F8FAFC</color>
+    <color name="editor_overlay">#99000000</color>
+    <color name="editor_delete_overlay">#99FF5252</color>
+    <color name="glass_hero_button_label">#4338CA</color>
+
+    <!-- Glass panes (GlassDrawable): body, light on the upper part, rim -->
+    <color name="glass_pane_start">#80FFFFFF</color>
+    <color name="glass_pane_end">#40FFFFFF</color>
+    <color name="glass_pane_sheen">#4DFFFFFF</color>
+    <color name="glass_rim_bright">#FFFFFFFF</color>
+    <color name="glass_rim_dim">#59FFFFFF</color>
+    <color name="glass_glow_tertiary">#80FF8CC8</color>
+    <color name="glass_glow_tertiary_clear">#00FF8CC8</color>
+    <color name="glass_glow_secondary_clear">#009B6BFF</color>
+    <color name="glass_glow_cyan">#8038DDF0</color>
+    <color name="glass_glow_cyan_clear">#0038DDF0</color>
+    <!-- Dialogs and sheets. See-through in values-v31, where the content behind them is blurred -->
+    <color name="glass_sheet">#F5F8FBFF</color>
+</resources>

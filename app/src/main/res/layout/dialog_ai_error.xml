@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="@drawable/glass_dialog_background">
+
+    <!-- Red Icon Circle -->
+    <LinearLayout
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:gravity="center"
+        android:background="@drawable/bg_circle_amber"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚠️"
+            android:textSize="@dimen/text_display" />
+    </LinearLayout>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/error_dialog_title"
+        android:textSize="@dimen/text_title_large"
+        android:textStyle="bold"
+        android:textColor="@color/colorTextPrimary"
+        android:gravity="center"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Error message -->
+    <TextView
+        android:id="@+id/tv_error_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/error_dialog_default_message"
+        android:textSize="@dimen/text_small"
+        android:textColor="@color/colorTextSecondary"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="8dp"
+        android:paddingHorizontal="4dp" />
+
+    <!-- Hint -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/error_dialog_hint"
+        android:textSize="@dimen/text_caption"
+        android:textColor="@color/colorTextHint"
+        android:gravity="center"
+        android:layout_marginBottom="26dp" />
+
+    <!-- Try Again button -->
+    <Button
+        android:stateListAnimator="@animator/glass_press"
+        app:backgroundTint="@null"
+        android:id="@+id/btn_try_again"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/glass_button_primary"
+        android:text="@string/btn_try_again"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_subtitle"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Cancel button -->
+    <Button
+        android:id="@+id/btn_cancel_error"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/glass_chip_unselected"
+        android:text="@string/btn_cancel"
+        android:textColor="@color/colorTextPrimary"
+        android:textSize="@dimen/text_body_large"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:stateListAnimator="@null" />
+
+</LinearLayout>

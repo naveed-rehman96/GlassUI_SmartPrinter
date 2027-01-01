@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Background: Cloud Blue -->
+    <path android:fillColor="#0288D1"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Cloud body: three overlapping circles + bottom fill -->
+    <!-- Left circle -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M10,30A9,9 0,1,1 28,30A9,9 0,1,1 10,30Z"/>
+    <!-- Right circle -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M22,28A8,8 0,1,1 38,28A8,8 0,1,1 22,28Z"/>
+    <!-- Top centre circle -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M15,29A7,7 0,1,1 29,29A7,7 0,1,1 15,29Z"/>
+    <!-- Bottom fill to make cloud flat-bottomed -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M10,29L38,29L38,36L10,36Z"/>
+    <!-- Download arrow -->
+    <path android:fillColor="#0288D1"
+        android:pathData="M21,30L27,30L27,36L21,36Z"/>
+    <path android:fillColor="#0288D1"
+        android:pathData="M17,34L24,42L31,34Z"/>
+</vector>

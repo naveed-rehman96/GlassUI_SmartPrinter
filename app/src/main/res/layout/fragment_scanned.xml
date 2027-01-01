@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <LinearLayout
+        
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+        android:minHeight="68dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/scanned"
+            style="@style/Widget.Glass.ScreenTitle" />
+
+
+        </LinearLayout>
+
+        <!-- Selection mode bar (covers the toolbar) -->
+        <LinearLayout
+            android:id="@+id/bar_selection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="58dp"
+            android:background="@color/colorPrimaryContainer"
+            android:elevation="4dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="4dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/btn_sel_close"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/action_cancel_selection"
+                android:padding="12dp"
+                android:src="@drawable/ic_close"
+                app:tint="@color/colorOnPrimaryContainer" />
+
+            <TextView
+                android:id="@+id/tv_sel_count"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:textColor="@color/colorOnPrimaryContainer"
+                android:textSize="@dimen/text_title"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/btn_sel_all"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/select_all"
+                android:padding="12dp"
+                android:src="@drawable/ic_check_thick"
+                app:tint="@color/colorOnPrimaryContainer" />
+
+            <ImageView
+                android:id="@+id/btn_sel_share"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/share"
+                android:padding="12dp"
+                android:src="@drawable/ic_set_share"
+                app:tint="@color/colorOnPrimaryContainer" />
+
+            <ImageView
+                android:id="@+id/btn_sel_delete"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/delete_file"
+                android:padding="12dp"
+                android:src="@drawable/ic_fb_delete"
+                app:tint="@color/colorError" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tab_scanned_type"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_height="wrap_content"
+        app:tabMode="fixed"
+        app:tabGravity="fill" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="2dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:background="@drawable/glass_input_background"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="14dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_search"
+                app:tint="@color/colorTextSecondary" />
+
+            <EditText
+                android:id="@+id/et_search"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:autofillHints="off"
+                android:background="@null"
+                android:hint="@string/files_search_hint"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:maxLines="1"
+                android:textColor="@color/colorTextPrimary"
+                android:textColorHint="@color/colorTextHint"
+                android:textSize="@dimen/text_body_large" />
+
+            <ImageView
+                android:id="@+id/btn_search_clear"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/ui_cd_close_search"
+                android:padding="14dp"
+                android:src="@drawable/ic_close"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/btn_sort"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="6dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/files_sort_title"
+            android:padding="12dp"
+            android:src="@drawable/ic_sort"
+            app:tint="@color/colorPrimary" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.glassprint.scanner.app.util.ui.EmptyStateView
+            android:id="@+id/ll_empty"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            app:esvActionText="@string/empty_scan_now"
+            app:esvIcon="@drawable/ic_nav_scanned"
+            app:esvMessage="@string/empty_scanned_msg"
+            app:esvTitle="@string/no_scanned_docs" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_pdfs"
+            android:tag="under_navigation"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="12dp"
+            android:clipToPadding="false"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+</LinearLayout>

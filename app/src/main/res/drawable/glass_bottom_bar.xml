@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable xmlns:app="http://schemas.android.com/apk/res-auto"
+    class="com.glassprint.scanner.app.util.ui.glass.GlassDrawable"
+    app:glassFillStart="@color/glass_pane_start"
+    app:glassFillEnd="@color/glass_pane_end"
+    app:glassSheen="@color/glass_pane_sheen"
+    app:glassRimBright="@color/glass_rim_bright"
+    app:glassRimDim="@color/glass_rim_dim"
+    app:glassRadius="@dimen/radius_sheet"
+    app:glassShadow="@color/glass_shadow"
+    app:glassShadowSize="@dimen/glass_shadow_size" />

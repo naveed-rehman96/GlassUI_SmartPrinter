@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#2E7D32"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Pen body (diagonal rectangle) -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M26,9L33,9L33,12L18,34L11,34L11,31Z"/>
+    <!-- Pen tip triangle -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.7"
+        android:pathData="M11,34L14,37L18,34Z"/>
+    <!-- Pen tip point -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M13,36L14,39L15,37Z"/>
+    <!-- Pen highlight stripe -->
+    <path android:fillColor="#2E7D32" android:fillAlpha="0.3"
+        android:pathData="M28,9L33,9L33,12L30,12Z"/>
+    <!-- Signature wavy line -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.0"
+        android:strokeColor="#FFFFFF" android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M10,42Q14,38 18,42Q22,46 26,42Q30,38 34,42Q37,39 40,42"/>
+</vector>

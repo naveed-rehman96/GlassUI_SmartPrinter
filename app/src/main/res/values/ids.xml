@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- View tags of GlassWindowBlur -->
+    <item name="glass_focus_watcher" type="id" />
+    <item name="glass_frosted" type="id" />
+    <item name="glass_frost_animator" type="id" />
+</resources>

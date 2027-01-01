@@ -1,0 +1,1101 @@
+<resources>
+    <string name="app_name">Glass Print</string>
+    <string name="app_name_display">Glass Print</string>
+    <string name="app_title">Glass Print &amp; Scanner</string>
+
+    <!-- Splash -->
+    <string name="splash_subtitle">Wireless Printing</string>
+    <string name="splash_description">Print Wirelessly From Mobile in Seconds</string>
+    <string name="splash_illustration">Printer illustration</string>
+
+    <!-- Home -->
+    <string name="home_title">Glass Print &amp; Scanner</string>
+    <string name="no_printer_added">No Printer Added</string>
+    <string name="no_printer_desc">Please make sure your phone &amp; printer are connected to the same wifi network</string>
+    <string name="tap_to_connect">Tap To Connect</string>
+    <string name="scan_document">Scan Document</string>
+    <string name="scan_document_desc">Capture &amp; digitize papers\nSave as PDF instantly</string>
+    <string name="scan_now">Scan Now</string>
+
+    <!-- Grid items -->
+    <string name="photos">Photos</string>
+    <string name="documents">Documents</string>
+    <string name="webpage">Webpage</string>
+    <string name="collage">Collage</string>
+    <string name="photo_crop">Crop</string>
+    <string name="email">Email</string>
+    <string name="print_cards">Print Cards</string>
+    <string name="printables">Printables</string>
+    <string name="one_drive">Cloud</string>
+    <string name="labels">Labels</string>
+    <string name="formats">Formats</string>
+    <string name="notes">Notes</string>
+    <string name="calendar">Calendar</string>
+    <string name="quizzes">Quizzes</string>
+    <string name="clipboard">Clipboard</string>
+    <string name="text_ocr">Text OCR</string>
+    <string name="contacts">Contacts</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_scanned">Scanned</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Add Image Bottom Sheet -->
+    <string name="add_image">Add Image</string>
+    <string name="add_image_desc">Choose an option to add an image.</string>
+    <string name="open_gallery">Open Gallery</string>
+    <string name="open_camera">Open Camera</string>
+
+    <!-- Photos -->
+    <string name="all_photos">All Photos</string>
+    <string name="albums">Albums</string>
+    <string name="download">Download</string>
+
+    <!-- Print -->
+    <string name="print">Print</string>
+    <string name="print_image">Print Image</string>
+    <string name="print_webpage">Print Webpage</string>
+    <string name="print_count_badge">01</string>
+
+    <!-- Printables -->
+    <string name="christmas">Christmas</string>
+    <string name="new_year_2026">New Year 2026</string>
+    <string name="wedding_ceremony">Wedding Ceremony</string>
+    <string name="wedding_anniversary">Wedding Anniversary</string>
+    <string name="see_all">See All</string>
+
+    <!-- Label Shapes -->
+    <string name="label_shapes">Label Shapes</string>
+    <string name="rectangle">Rectangle</string>
+    <string name="circle">Circle</string>
+    <string name="ellipse">Ellipse</string>
+    <string name="square">Square</string>
+    <string name="next">Next</string>
+
+    <!-- Labels -->
+    <string name="rectangle_label_templates">Rectangle Label Templates</string>
+    <string name="label_2_per_sheet">2 Per Sheet</string>
+    <string name="label_4_per_sheet">4 Per Sheet</string>
+    <string name="label_6_per_sheet">6 Per Sheet</string>
+    <string name="label_8_per_sheet">8 Per Sheet</string>
+    <string name="label_15_per_sheet">15 Per Sheet</string>
+    <string name="label_18_per_sheet">18 Per Sheet</string>
+    <string name="label_size_1x1_5">1\" × 1.5\"</string>
+    <string name="label_size_1x2_5">1\" × 2.5\"</string>
+    <string name="label_size_3_33x4">3.33\" × 4\"</string>
+    <string name="label_size_2x3">2\" × 3\"</string>
+    <string name="label_size_8_33x10">8.33\" × 10\"</string>
+    <string name="label_size_10x12">10\" × 12\"</string>
+
+    <!-- Preview -->
+    <string name="preview">Preview</string>
+
+    <!-- Quizzes -->
+    <string name="quiz_title">Quizzes</string>
+    <string name="select_topics">Select Topics</string>
+    <string name="total_questions">Total Questions</string>
+    <string name="create_quiz">Create Quiz</string>
+    <string name="topic_general_knowledge">General Knowledge</string>
+    <string name="topic_science">Science</string>
+    <string name="topic_history">History</string>
+    <string name="topic_geography">Geography</string>
+    <string name="topic_technology">Technology</string>
+    <string name="topic_literature">Literature</string>
+    <string name="topic_food_drink">Food and Drink</string>
+    <string name="topic_tv_shows">TV Shows</string>
+    <string name="topic_movies">Movies</string>
+    <string name="topic_music">Music</string>
+    <string name="topic_sports">Sports</string>
+    <string name="topic_pop_culture">Pop Culture</string>
+    <string name="topic_travel">Travel</string>
+    <string name="topic_mathematics">Mathematics</string>
+    <string name="topic_animals">Animals</string>
+
+    <!-- Custom Topic -->
+    <string name="custom_topic_title">Custom Topic</string>
+    <string name="custom_topic_subtitle">Type any topic and the AI will generate questions for it</string>
+    <string name="custom_topic_hint">e.g. Space Exploration, Ancient Rome…</string>
+    <string name="btn_add">Add</string>
+    <string name="custom_topic_empty_error">Please enter a topic name</string>
+
+    <!-- AI Quiz Generation -->
+    <string name="ai_quiz_generator_title">AI Quiz Generator</string>
+    <string name="ai_quiz_generator_subtitle">Generate unique questions with AI</string>
+    <string name="ai_badge">AI</string>
+    <string name="generate_with_ai">✨ Generate with AI</string>
+    <string name="use_local_library">Generate Quiz Offline</string>
+    <string name="ai_generating_title">✨ Generating Quiz…</string>
+    <string name="ai_generating_subtitle">AI is crafting your questions.\nThis may take a moment…</string>
+    <string name="ai_remaining_count">%1$d of %2$d free generations remaining today</string>
+    <string name="please_select_topic">Please select at least one topic first</string>
+
+    <!-- Limit Exceeded Dialog -->
+    <string name="limit_dialog_title">Daily Limit Reached</string>
+    <string name="limit_dialog_message">You\'ve used all your free AI quiz generations for today.\nCome back tomorrow — limit resets at midnight!</string>
+    <string name="limit_dialog_usage">%1$d of %2$d used today</string>
+    <string name="btn_got_it">Got it</string>
+
+    <!-- AI Error Dialog -->
+    <string name="error_dialog_title">Generation Failed</string>
+    <string name="error_dialog_default_message">Something went wrong while connecting to the AI. Please try again.</string>
+    <string name="error_dialog_hint">Tip: Check your internet connection and try again</string>
+    <string name="btn_try_again">Try Again</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- View Quiz -->
+    <string name="view_quiz">View Quiz</string>
+    <string name="question_sheet">Question Sheet</string>
+    <string name="answer_sheet">Answer Sheet</string>
+    <string name="preview_and_print">Preview &amp; Print</string>
+    <string name="quiz_preview">Quiz Preview</string>
+    <string name="generate_pdf">Generate PDF</string>
+    <string name="question_count">%d Questions</string>
+
+    <!-- Clipboard -->
+    <string name="clear">Clear</string>
+    <string name="paste_from_clipboard">Paste from Clipboard</string>
+    <string name="convert_to_pdf_and_print">Convert to PDF &amp; Print</string>
+    <string name="clipboard_empty_title">Clipboard is empty</string>
+    <string name="clipboard_empty_desc">Copy some text or an image, then tap Paste below</string>
+    <string name="clipboard_is_empty">Clipboard is empty</string>
+    <string name="clipboard_has_image">Image ready to paste</string>
+    <string name="clipboard_unknown">Unknown clipboard content</string>
+    <string name="clipboard_read_failed">Could not read clipboard content</string>
+    <string name="clipboard_image_load_failed">Could not load image from clipboard</string>
+    <string name="pdf_generation_failed">PDF generation failed</string>
+    <string name="pasted_text_label">Pasted Text</string>
+    <string name="pasted_image_label">Pasted Image</string>
+
+    <!-- Formats / Select Layout -->
+    <string name="select_layout">Select Layout</string>
+    <string name="fmt_2_per_sheet">2 Per Sheet</string>
+    <string name="fmt_4_per_sheet">4 Per Sheet</string>
+    <string name="fmt_6_per_sheet">6 Per Sheet</string>
+    <string name="fmt_8_per_sheet">8 Per Sheet</string>
+    <string name="fmt_2_size">1\" × 1.5\"</string>
+    <string name="fmt_4_size">1\" × 2.5\"</string>
+    <string name="fmt_6_size">3.33\" × 4\"</string>
+    <string name="fmt_8_size">2\" × 3\"</string>
+
+    <!-- PDF Preview -->
+    <string name="pdf_preview">PDF Preview</string>
+    <string name="print_pdf">Print PDF</string>
+
+    <!-- Calendar -->
+    <string name="select_month">Select Month</string>
+    <string name="choose_layout">Choose Layout</string>
+    <string name="change_photo">Change Photo</string>
+    <string name="save_as_pdf">Save as PDF</string>
+
+    <!-- Contacts -->
+    <string name="search">Search</string>
+    <string name="select_all">Select All</string>
+
+    <!-- Tools Categories -->
+    <string name="cat_convert_to_pdf">Convert to PDF</string>
+    <string name="cat_create_generate">Create &amp; Generate</string>
+    <string name="cat_edit_annotate">Edit &amp; Annotate</string>
+    <string name="cat_organize_pages">Organize Pages</string>
+
+    <!-- Tools -->
+    <string name="tools">Tools</string>
+    <string name="word_to_pdf">Word To PDF</string>
+    <string name="ppt_to_pdf">PPT To PDF</string>
+    <string name="excel_to_pdf">Excel To PDF</string>
+    <string name="image_to_pdf">Image To PDF</string>
+    <string name="page_number">Page Number</string>
+    <string name="watermark">Watermark</string>
+    <string name="create_pdf">Create PDF</string>
+    <string name="qr_to_pdf">QR To PDF</string>
+    <string name="merge_pdf">Merge PDF</string>
+    <string name="reorder_pages">Reorder Pages</string>
+    <string name="delete_pages">Delete Pages</string>
+    <string name="sign_pdf">Sign PDF</string>
+    <string name="browser_to_pdf">Browser to PDF</string>
+
+    <!-- PDF Tools -->
+    <string name="add_page_numbers">Add Page Numbers</string>
+    <string name="apply_watermark">Apply Watermark</string>
+    <string name="text_format">Text Format</string>
+    <string name="page_number_position">Page Number Position</string>
+    <string name="watermark_position">Watermark Position</string>
+    <string name="settings_section">Settings</string>
+    <string name="text_label">Text</string>
+    <string name="font_type">Font Type</string>
+    <string name="font_size">Font Size</string>
+    <string name="font_style">Font Style</string>
+    <string name="color_label">Color</string>
+    <string name="alignment">Alignment</string>
+    <string name="vertical_adjustment">Vertical Adjustment</string>
+    <string name="horizontal_adjustment">Horizontal Adjustment</string>
+    <string name="transparency">Transparency</string>
+    <string name="rotation">Rotation</string>
+    <string name="insert_only_page_number">Insert Only Page Number</string>
+    <string name="page_x_of_y">Page X of Y</string>
+    <string name="font_helvetica">Helvetica</string>
+    <string name="font_times">Times</string>
+    <string name="font_courier">Courier</string>
+    <string name="style_regular">Regular</string>
+    <string name="style_bold">Bold</string>
+    <string name="style_italic">Italic</string>
+    <string name="align_center">Center</string>
+    <string name="align_left">Left</string>
+    <string name="align_right">Right</string>
+    <string name="align_middle_center">Middle Center</string>
+    <string name="merge_pdfs_title">Merge PDFs</string>
+    <string name="select_pdf">Select PDF</string>
+    <string name="select_pdfs">Select PDFs</string>
+    <string name="add_pdf">+ Add PDF</string>
+    <string name="merging_pdfs">Merging PDFs…</string>
+    <string name="merged_pdf">Merged PDF</string>
+    <string name="delete_pages_title">Delete Pages</string>
+    <string name="delete_pages_info">Delete any pages — supported for documents with up to 100 pages</string>
+    <string name="reset">RESET</string>
+    <string name="confirm_save">Confirm &amp; Save</string>
+    <string name="sign_pdf_title">Sign PDF</string>
+    <string name="add_signature">Add Signature</string>
+    <string name="put_signature_on_pdf">Put your signature on the PDF document</string>
+    <string name="import_signature">Import Signature</string>
+    <string name="scan_signature">Scan Signature</string>
+    <string name="draw_your_signature">Draw Your Signature</string>
+    <string name="save_signed_pdf">Save Signed PDF</string>
+    <string name="qr_to_pdf_title">QR to PDF</string>
+    <string name="scan_qr_code">Scan QR Code</string>
+    <string name="scanned_content">Scanned Content</string>
+    <string name="generate_pdf_from_qr">Generate PDF from QR</string>
+    <string name="image_to_pdf_title">Image to PDF</string>
+    <string name="add_images">+ Add Images</string>
+    <string name="converting">Converting…</string>
+    <string name="reorder_pages_title">Reorder Pages</string>
+    <string name="drag_to_reorder">Drag pages to reorder them</string>
+    <string name="save_reordered">Save Reordered PDF</string>
+    <string name="password_protect_title">Password Protect</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="protect_pdf">Protect PDF</string>
+    <string name="split_pdf_title">Split PDF</string>
+    <string name="enter_split_page">Split at page number</string>
+    <string name="split_pdf_btn">Split PDF</string>
+    <string name="processing">Processing…</string>
+    <string name="please_wait">Please wait</string>
+    <string name="rename_file_title">Rename Your File</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="rename">Rename</string>
+    <string name="saved_successfully">Saved successfully!</string>
+    <string name="error_select_pdf">Please select a PDF file first</string>
+    <string name="error_processing">Processing failed. Please try again.</string>
+    <string name="no_pages_to_delete">No pages selected for deletion</string>
+    <string name="confidential_default">Confidential</string>
+    <string name="size_label">Size: %s</string>
+    <string name="page_number_badge">Page %d</string>
+    <string name="open_pdf">Open PDF</string>
+    <string name="share_pdf">Share PDF</string>
+    <string name="delete_file">Delete</string>
+    <string name="split_pdf">Split PDF</string>
+    <string name="password_protect">Password Protect</string>
+
+    <!-- Scanned -->
+    <string name="scanned">Scanned</string>
+    <string name="no_scanned_docs">No scanned documents yet</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="application">Application</string>
+    <string name="printer_compatible_list">Printer Compatible List</string>
+    <string name="change_language">Change Language</string>
+    <string name="how_to_connect">How To Connect</string>
+    <string name="general">General</string>
+    <string name="report_an_issue">Report an Issue</string>
+    <string name="send_love">Send Love</string>
+    <string name="terms_of_use">Terms of Use</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="share_app">Share App</string>
+    <string name="more_apps">More Apps</string>
+    <string name="app_version">App Version : 1.0.0</string>
+
+    <!-- Document Scanner -->
+    <string name="scanner_mode_detect">Detection</string>
+    <string name="scanner_mode_auto">Auto Capture</string>
+    <string name="scanner_mode_crop">Auto Crop</string>
+    <string name="scanner_hint_searching">Searching for document…</string>
+    <string name="scanner_hint_detected">Document detected!</string>
+    <string name="scanner_hint_hold_steady">Hold steady…</string>
+    <string name="scanner_hint_capturing">Capturing!</string>
+    <string name="scanner_result_title">Scanned Document</string>
+    <string name="scanner_convert_pdf">Convert to PDF</string>
+    <string name="scanner_save_image">Save as Image</string>
+    <string name="scanner_retake">Retake</string>
+    <string name="scanner_opencv_error">OpenCV failed to load</string>
+    <string name="scanner_capture_failed">Capture failed. Please try again.</string>
+    <string name="scanner_pdf_failed">Could not create PDF</string>
+    <string name="scanner_saved">Saved to gallery</string>
+
+    <!-- Crop Adjustment -->
+    <string name="crop_adjust_title">Adjust Crop</string>
+    <string name="crop_apply">Crop &amp; Enhance</string>
+    <string name="crop_skip">Skip</string>
+    <string name="crop_hint">Drag the corners to adjust the document boundary</string>
+
+    <!-- Multi-page scan session -->
+    <string name="scan_pages_title">Scanned Pages</string>
+    <string name="scan_add_more">+ Add More</string>
+    <string name="scan_save_all_pdf">Save as PDF</string>
+    <string name="scan_save_all_images">Save as Images</string>
+    <string name="scan_saved_images">Saved %d images to Pictures</string>
+
+    <!-- Edit Page -->
+    <string name="edit_page_title">Edit Page</string>
+    <string name="edit_page_done">Done</string>
+    <string name="edit_tab_crop">✂ Crop</string>
+    <string name="edit_tab_rotate">↺ Rotate</string>
+    <string name="edit_tab_filter">◑ Filter</string>
+    <string name="edit_apply_crop">Apply Crop</string>
+    <string name="edit_apply_filter">Apply</string>
+    <string name="edit_rotate_ccw">↺ 90°</string>
+    <string name="edit_rotate_cw">90° ↻</string>
+
+    <!-- ⚠ BEFORE UPLOADING TO PLAY STORE: replace these URLs with your hosted pages -->
+    <string name="url_privacy_policy">https://sites.google.com/view/hive-mind-policy/home</string>
+    <string name="url_how_to_connect">https://your-domain.com/how-to-connect</string>
+    <string name="url_more_apps">https://play.google.com/store/apps/developer?id=YourDeveloperName</string>
+
+    <!-- AI Generated Documents -->
+    <string name="ai_generated">AI Generated</string>
+    <string name="cover_letter">Cover Letter</string>
+    <string name="application_letter">Application Letter</string>
+    <string name="resume_cv">Resume / CV</string>
+    <string name="business_letter">Business Letter</string>
+    <string name="thank_you_letter">Thank You Letter</string>
+
+    <!-- Report issue email -->
+    <string name="email_support">Hivemindsupport@gmail.com</string>
+    <string name="email_subject_report">Glass Print - Issue Report</string>
+
+    <!-- Share -->
+    <string name="share_app_text">Check out Glass Print &amp; Scanner! https://play.google.com/store/apps/details?id=%s</string>
+
+    <!-- Common buttons -->
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_change_printer">Change Printer</string>
+    <string name="btn_generating">Generating…</string>
+    <string name="btn_convert_print_pdf">Convert &amp; Print PDF</string>
+    <string name="btn_convert_pdf_preview">Convert to PDF &amp; Preview</string>
+
+    <!-- Printer discovery / status -->
+    <string name="scanning_for_printers">Scanning for printers…</string>
+    <string name="scan_complete">Scan complete</string>
+    <string name="printer_connecting">Connecting to printer…</string>
+    <string name="printer_sending_job">Sending print job…</string>
+
+    <!-- Page / photo counts -->
+    <string name="page_count_one">1 page</string>
+    <string name="page_count_plural">%d pages</string>
+    <string name="photo_count">Photos (%d)</string>
+
+    <!-- Contacts -->
+    <string name="contacts_selected_of_total">%1$d of %2$d selected</string>
+    <string name="contacts_permission_denied">Contacts permission denied.\nGrant it in Settings to load contacts.</string>
+
+    <!-- QR to PDF -->
+    <string name="qr_scan_prompt">Scan a QR code</string>
+    <string name="qr_code_content_prefix">QR Code Content</string>
+
+    <!-- Alignment position labels -->
+    <string name="pos_top_left">Top Left</string>
+    <string name="pos_top_center">Top Center</string>
+    <string name="pos_top_right">Top Right</string>
+    <string name="pos_middle_left">Middle Left</string>
+    <string name="pos_middle_right">Middle Right</string>
+    <string name="pos_bottom_left">Bottom Left</string>
+    <string name="pos_bottom_center">Bottom Center</string>
+    <string name="pos_bottom_right">Bottom Right</string>
+
+    <!-- Dialog titles -->
+    <string name="dialog_delete_file_title">Delete file?</string>
+    <string name="dialog_loading_pages">Loading pages…</string>
+    <string name="dialog_delete_pages_title">Delete %d page(s)?</string>
+    <string name="dialog_saving">Saving…</string>
+    <string name="dialog_loading">Loading…</string>
+    <string name="dialog_protecting_pdf">Protecting PDF…</string>
+    <string name="dialog_generating_pdf">Generating PDF…</string>
+    <string name="dialog_applying_watermark">Applying Watermark…</string>
+    <string name="dialog_print_error">Print Error</string>
+
+    <!-- Dialog messages -->
+    <string name="dialog_delete_file_msg">Remove \'%s\' from converted files?</string>
+    <string name="dialog_delete_msg">Remove \'%s\'?</string>
+    <string name="dialog_delete_pages_msg">This will permanently delete the selected pages.</string>
+
+    <!-- Toast / inline messages -->
+    <string name="toast_saved">Saved!</string>
+    <string name="toast_saved_file">Saved: %s</string>
+    <string name="toast_file_not_found">File not found</string>
+    <string name="toast_no_pdf_viewer">No PDF viewer found</string>
+    <string name="toast_coming_soon">Coming soon!</string>
+    <string name="toast_camera_permission">Camera permission is required</string>
+    <string name="toast_no_pdf_available">No PDF available</string>
+    <string name="toast_pdf_not_found">PDF file not found</string>
+    <string name="toast_pdf_render_failed">Could not render PDF</string>
+    <string name="toast_page_loading">Page is still loading…</string>
+    <string name="toast_page_not_ready">Page not ready, please wait</string>
+    <string name="toast_add_photos_first">Please add photos first</string>
+    <string name="toast_select_photo_first">Please select a photo first</string>
+    <string name="toast_select_two_photos">Select at least 2 photos for a collage</string>
+    <string name="save">Save</string>
+    <string name="share">Share</string>
+    <string name="toast_pdf_saved">Saved to Downloads</string>
+    <string name="toast_pdf_save_failed">Could not save file</string>
+    <string name="toast_pdf_share_failed">Could not share file</string>
+    <string name="collage_maker_title">Collage Maker</string>
+    <string name="photo_crop_title">Crop Photo</string>
+    <string name="btn_create_collage">Create Collage</string>
+    <string name="btn_crop_done">Done</string>
+    <string name="collage_choose_layout">Choose a layout</string>
+
+    <!-- Webpage → Document -->
+    <string name="hint_enter_url">Enter or paste a URL</string>
+    <string name="go">Go</string>
+    <string name="page_size_a4">A4</string>
+    <string name="page_size_letter">Letter</string>
+    <string name="orientation_portrait">Portrait</string>
+    <string name="orientation_landscape">Landscape</string>
+    <string name="include_images">Images</string>
+    <string name="page_numbers">Page #</string>
+    <string name="export_txt">Export TXT</string>
+    <string name="toast_invalid_url">Enter a valid URL</string>
+    <string name="toast_txt_exported">Text file saved</string>
+    <string name="toast_txt_export_failed">Could not export text</string>
+
+    <!-- Image preview (Collage / Crop output) -->
+    <string name="image_preview">Image Preview</string>
+    <string name="toast_image_saved">Saved to Pictures</string>
+    <string name="toast_image_save_failed">Could not save image</string>
+    <string name="toast_image_share_failed">Could not share image</string>
+
+    <!-- Crop screen extras -->
+    <string name="crop_ratio_free">Free</string>
+    <string name="crop_flip_h">Flip H</string>
+    <string name="crop_flip_v">Flip V</string>
+    <string name="crop_reset">Reset</string>
+    <string name="crop_straighten">Straighten</string>
+    <string name="ratio_1_1">1:1</string>
+    <string name="ratio_4_3">4:3</string>
+    <string name="ratio_16_9">16:9</string>
+    <string name="ratio_3_2">3:2</string>
+
+    <!-- Collage extras -->
+    <string name="collage_spacing">Spacing</string>
+    <string name="collage_border">Border</string>
+    <string name="collage_radius">Corners</string>
+    <string name="collage_background">Background</string>
+    <string name="collage_filter">Filter</string>
+    <string name="collage_add_text">Add Text</string>
+    <string name="collage_swap_hint">Tap two photos to swap them</string>
+    <string name="collage_text_hint">Caption (optional)</string>
+    <string name="apply">Apply</string>
+    <string name="collage_swap_on">Swap: On</string>
+    <string name="collage_swap_off">Swap</string>
+    <string name="canvas_ratio">Canvas</string>
+    <string name="design">Design</string>
+    <string name="copy">Copy</string>
+    <string name="toast_text_copied">Text copied to clipboard</string>
+    <string name="scan_dialog_title">Document scanned</string>
+    <string name="scan_action_view_pdf">View / Print PDF</string>
+    <string name="scan_action_extract_text">Extract Text (OCR)</string>
+    <string name="toast_select_contact">Please select at least one contact</string>
+    <string name="toast_no_pdf_selected">No PDF selected</string>
+    <string name="toast_no_signature">No signature added</string>
+    <string name="toast_pdf_signed">PDF signed and saved!</string>
+    <string name="toast_select_pdf_first">Please select a PDF first</string>
+    <string name="toast_enter_password_hint">Please enter a password</string>
+    <string name="toast_passwords_not_match">Passwords do not match</string>
+    <string name="toast_pdf_protected">PDF password protected!</string>
+    <string name="toast_select_image">Please select at least one image</string>
+    <string name="toast_no_qr_scanned">No QR code scanned</string>
+    <string name="toast_scan_qr_first">Please scan a QR code or enter text first</string>
+    <string name="toast_select_pdf_file">Please select a PDF file first</string>
+    <string name="toast_pdf_read_failed">Could not read PDF</string>
+    <string name="toast_cannot_delete_all">Cannot delete all pages</string>
+    <string name="toast_select_two_pdfs">Please select at least 2 PDF files</string>
+    <string name="toast_add_image_first">Please add at least one image</string>
+    <string name="toast_draw_signature">Please draw a signature first</string>
+    <string name="toast_save_failed">Save failed</string>
+    <string name="toast_print_job_sent">Print job sent successfully!</string>
+    <string name="toast_invalid_ip">Enter a valid IP address (e.g. 192.168.1.100)</string>
+    <string name="toast_write_something_first">Please write something first</string>
+    <string name="error_generic">Error: %s</string>
+
+    <!-- AI Document Activity -->
+    <string name="aidoc_label_target_role">Target Role</string>
+    <string name="aidoc_label_industry_company">Industry / Company</string>
+    <string name="aidoc_label_subject_purpose">Subject / Purpose</string>
+    <string name="aidoc_label_company_recipient">Company / Recipient</string>
+    <string name="aidoc_label_company_name">Company</string>
+    <string name="aidoc_label_position_interviewed">Position Interviewed For</string>
+    <string name="aidoc_label_company_interviewer">Company / Interviewer</string>
+    <string name="aidoc_from_section">FROM — Sender</string>
+    <string name="aidoc_to_section">TO — Recipient</string>
+    <string name="aidoc_label_your_address">Your Address</string>
+    <string name="aidoc_label_your_phone">Your Phone</string>
+    <string name="aidoc_label_date">Date</string>
+    <string name="aidoc_label_recipient_name">Recipient Name / Title</string>
+    <string name="aidoc_label_recipient_address">Recipient Address</string>
+    <string name="aidoc_error_enter_name">Please enter your name</string>
+    <string name="aidoc_error_required">Required</string>
+    <string name="aidoc_progress_building_pdf">Building PDF…</string>
+    <string name="aidoc_progress_generating">Generating…</string>
+    <string name="aidoc_error_generation_failed">Generation failed: %s</string>
+    <string name="aidoc_error_unknown">Unknown error</string>
+
+    <!-- Calendar designs -->
+    <string name="cal_design_classic">Classic</string>
+    <string name="cal_design_side_photo">Side Photo</string>
+    <string name="cal_design_left_photo">Left Photo</string>
+    <string name="cal_design_framed">Framed</string>
+    <string name="cal_design_minimal">Minimal</string>
+    <string name="cal_design_modern">Modern</string>
+    <string name="cal_title_format">%1$s — %2$s %3$d</string>
+    <string name="cal_pdf_title_format">%1$s Calendar %2$s %3$d</string>
+
+    <!-- Edit page filters -->
+    <string name="filter_original">Original</string>
+    <string name="filter_enhanced">Enhanced</string>
+    <string name="filter_grayscale">Grayscale</string>
+    <string name="filter_bw">B&amp;W</string>
+    <string name="toast_crop_applied">Crop applied</string>
+    <string name="toast_no_filter_applied">Original — no filter applied</string>
+    <string name="toast_filter_applied">%s filter applied</string>
+
+    <!-- Quiz display -->
+    <string name="ai_limit_display">✨ Limit %1$d/%2$d</string>
+    <string name="question_number">Question %d</string>
+    <string name="toast_pdf_generation_failed_detail">PDF generation failed: %s</string>
+
+    <!-- Contacts -->
+    <!-- Text OCR -->
+    <string name="ocr_title">Text OCR</string>
+    <string name="ocr_source_camera">📷 Camera</string>
+    <string name="ocr_source_gallery">🖼️ Gallery</string>
+    <string name="ocr_placeholder">Pick a photo or take a picture to extract text</string>
+    <string name="ocr_recognizing">Recognizing text…</string>
+    <string name="ocr_result_label">Recognized Text (tap to edit)</string>
+    <string name="ocr_save_print">Save as PDF &amp; Print</string>
+    <string name="ocr_change_image">Change Image</string>
+    <string name="ocr_failed">Text recognition failed</string>
+    <string name="ocr_no_text">No text found in this image</string>
+    <string name="ocr_load_failed">Could not load image</string>
+
+    <string name="contact_initial_fallback">?</string>
+
+    <!-- File / PDF metadata display -->
+    <string name="file_info_format">%1$s · %2$s</string>
+    <string name="toast_camera_error">Camera error: %s</string>
+
+    <string name="pro_continue">Continue</string>
+    <string name="quick_print">Quick Print</string>
+    <string name="productivity">Productivity</string>
+    <string name="generated_document">Generated Document</string>
+    <string name="generating">Generating…</string>
+    <string name="noo">No</string>
+    <string name="yess">Yes</string>
+    <string name="str_are_you_sure_you_want_exit">Are you sure you want to exit the app?</string>
+    <string name="start_typing_your_note">Start typing your note…</string>
+    <string name="add">+ Add</string>
+    <string name="select_two_or_more_pdf_files_to_merge">Select two or more PDF files to merge</string>
+    <string name="new_note">New Note</string>
+    <string name="print_unavailable_title">Printer unavailable</string>
+    <string name="print_system_hint">%1$s\n\nYou can print with the Android system print service instead.</string>
+    <string name="print_no_printer_selected">No printer was selected.</string>
+    <string name="print_unreachable">Cannot reach %1$s. Make sure it is powered on and on the same Wi-Fi network.</string>
+    <string name="print_not_ready">%1$s is not ready to accept jobs (offline, stopped or out of paper/ink).</string>
+    <string name="print_unsupported_format">%1$s does not accept PDF or JPEG over the network.</string>
+    <string name="print_failed">Print failed: %1$s</string>
+    <string name="btn_use_system_print">Use system print</string>
+    <string name="btn_choose_another_printer">Choose printer</string>
+    <string name="print_status_checking">Checking printer…</string>
+    <string name="print_status_connected">Printer connected: %1$s</string>
+    <string name="print_status_offline">%1$s may be offline — you can choose another printer</string>
+    <string name="print_status_none">No printer selected yet — you\'ll pick one when you print</string>
+    <string name="scanned_tab_pdf">PDF</string>
+    <string name="scanned_tab_office">Office</string>
+    <string name="no_office_docs">No converted Word, Excel or PowerPoint files yet</string>
+    <string name="home_recent">Recent</string>
+    <string name="start_scanning">Start Scanning</string>
+    <string name="auto_edge_detection_crop_amp_adjust_enhance_nrotate_multi_page_merge_to_pdf"><![CDATA[Auto Edge Detection • Crop & Adjust • Enhance \nRotate • Multi-Page • Merge to PDF]]></string>
+    <string name="convert_to_pdf">Convert to PDF</string>
+    <string name="scanner">Scanner</string>
+    <string name="scan_history">Scan History</string>
+    <string name="no_scanned_documents_yet">No scanned documents yet</string>
+    <string name="ocr_image_to_text">OCR (Image to Text)</string>
+    <string name="appearance">Appearance</string>
+    <string name="appearance_subtitle">Choose how Glass Print looks</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_system_desc">Match your device settings</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_light_desc">Always use the light theme</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_dark_desc">Easy on the eyes, saves battery</string>
+    <string name="cd_selected">Selected</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_close">Close</string>
+    <string name="legal">Legal</string>
+    <string name="splash_and_scanner">&amp; Scanner</string>
+    <string name="ui_ai_document">AI Document</string>
+    <string name="ui_add_printer_by_ip">Add Printer by IP Address</string>
+    <string name="ui_collage_min_photos">Add at least 2 photos to build a collage</string>
+    <string name="ui_cd_add_clip">Add clip</string>
+    <string name="ui_all">All</string>
+    <string name="ui_hint_ai_background">Brief background, skills, or anything specific to include…</string>
+    <string name="ui_cd_camera">Camera</string>
+    <string name="ui_category">Category</string>
+    <string name="ui_category_name">Category Name</string>
+    <string name="ui_choose_language">Choose Your Language</string>
+    <string name="ui_label_fill_subtitle">Choose how to fill your label slots</string>
+    <string name="ui_cd_clip_image">Clip image</string>
+    <string name="ui_cd_close_search">Close search</string>
+    <string name="ui_confirm">Confirm</string>
+    <string name="ui_convert_now">Convert Now</string>
+    <string name="ui_convert_from_pdf">Convert from PDF</string>
+    <string name="ui_cd_delete_page">Delete page</string>
+    <string name="ui_cd_delete_signature">Delete signature</string>
+    <string name="ui_label_mode_different">Different Images</string>
+    <string name="ui_document_converter">Document Converter</string>
+    <string name="ui_cd_document_preview">Document preview</string>
+    <string name="ui_drag_number">Drag number to reposition</string>
+    <string name="ui_drag_watermark">Drag watermark to reposition</string>
+    <string name="ui_cd_draw">Draw</string>
+    <string name="ui_cd_dropdown">Dropdown</string>
+    <string name="ui_edit">Edit</string>
+    <string name="ui_hint_output_name">Enter output file name</string>
+    <string name="ui_cd_favorite">Favorite</string>
+    <string name="ui_fill_labels">Fill Labels</string>
+    <string name="ui_aidoc_subtitle">Fill in the details and let AI write your document.</string>
+    <string name="ui_printer_ip_hint">Find the IP in your printer\'s network settings or router admin page.</string>
+    <string name="ui_cd_gallery">Gallery</string>
+    <string name="ui_cd_image">Image</string>
+    <string name="ui_quiz_key_points">Key Points / Background</string>
+    <string name="ui_label_preview">Label Preview</string>
+    <string name="ui_cd_label_image">Label image</string>
+    <string name="ui_language">Language</string>
+    <string name="ui_clip_links">Links</string>
+    <string name="ui_loading">Loading…</string>
+    <string name="ui_cd_locked">Locked</string>
+    <string name="ui_cd_no_contacts">No contacts</string>
+    <string name="ui_empty_contacts">No contacts found</string>
+    <string name="ui_cd_no_photos">No photos</string>
+    <string name="ui_empty_photos_selected">No photos selected</string>
+    <string name="ui_printers_none_found">No printers found automatically.\nIf your printer is on a wired (LAN) network, use Add by IP below.</string>
+    <string name="ui_empty_questions">No questions generated yet.</string>
+    <string name="ui_cd_no_scans">No scans</string>
+    <string name="ui_hint_note_title">Note title…</string>
+    <string name="ui_output_file_name">OUTPUT FILE NAME</string>
+    <string name="ui_label_mode_one">One photo for all slots</string>
+    <string name="ui_open">Open</string>
+    <string name="ui_pdf_tools">PDF Tools</string>
+    <string name="ui_cd_pdf_page">PDF page</string>
+    <string name="ui_pdf_to_excel">PDF to Excel</string>
+    <string name="ui_pdf_to_ppt">PDF to PPT</string>
+    <string name="ui_pdf_to_word">PDF to Word</string>
+    <string name="ui_word_to_pdf">Word to PDF</string>
+    <string name="ui_cd_page">Page</string>
+    <string name="ui_cd_page_thumbnail">Page thumbnail</string>
+    <string name="ui_hint_password">Password</string>
+    <string name="ui_cd_paste">Paste</string>
+    <string name="ui_clip_personal">Personal</string>
+    <string name="ui_clip_work">Work</string>
+    <string name="ui_cd_photo">Photo</string>
+    <string name="ui_pick_all">Pick All</string>
+    <string name="ui_cd_pin">Pin</string>
+    <string name="ui_aidoc_position">Position / Title</string>
+    <string name="ui_print_labels">Print Labels</string>
+    <string name="ui_cd_printer">Printer</string>
+    <string name="ui_cd_remove">Remove</string>
+    <string name="ui_rescan">Rescan</string>
+    <string name="ui_selected_file">SELECTED FILE</string>
+    <string name="ui_label_mode_same">Same Image</string>
+    <string name="ui_scan">Scan</string>
+    <string name="ui_hint_qr_text">Scanned QR text will appear here…</string>
+    <string name="ui_cd_scanned_document">Scanned document</string>
+    <string name="ui_cd_scanned_page">Scanned page</string>
+    <string name="ui_hint_search_clips">Search clips…</string>
+    <string name="ui_cd_select">Select</string>
+    <string name="ui_select_file">Select File</string>
+    <string name="ui_select_printer">Select Printer</string>
+    <string name="ui_word_convert_hint">Select a Word (.docx / .txt) file from your device to convert into a print-ready PDF.</string>
+    <string name="ui_cd_select_image">Select image</string>
+    <string name="ui_language_subtitle">Select your preferred language</string>
+    <string name="ui_selected_images">Selected Images</string>
+    <string name="ui_cd_signature">Signature</string>
+    <string name="ui_smart_scanner">Smart Document Scanner</string>
+    <string name="ui_collage_tap_add">Tap + Add to choose photos</string>
+    <string name="ui_tap_select_image">Tap to select an image</string>
+    <string name="ui_cd_tool_icon">Tool Icon</string>
+    <string name="ui_hint_type_paste">Type or paste text…</string>
+    <string name="ui_cd_undo">Undo</string>
+    <string name="ui_label_mode_unique">Unique photo per slot</string>
+    <string name="ui_printer_wired_hint">Use this if your printer is on a wired network or not found above.</string>
+    <string name="ui_language_change_later">You can change this later in Settings</string>
+    <string name="ui_your_name">Your Name</string>
+    <string name="ui_clip_favorites">⭐ Favorites</string>
+    <string name="ui_clip_pinned">📌 Pinned</string>
+    <string name="ui_clip_private">🔒 Private</string>
+    <string name="ui_conversion_complete">✅ Conversion Complete</string>
+    <string name="ui_hint_eg_phone">e.g. +1 234 567 8900</string>
+    <string name="ui_hint_eg_company_address">e.g. 123 Company Ave, City, State</string>
+    <string name="ui_hint_eg_address">e.g. 123 Main St, City, State 12344</string>
+    <string name="ui_hint_eg_ip">e.g. 192.168.1.100</string>
+    <string name="ui_hint_eg_company">e.g. Google Inc.</string>
+    <string name="ui_hint_eg_recipient">e.g. Hiring Manager</string>
+    <string name="ui_hint_eg_name">e.g. John Smith</string>
+    <string name="ui_hint_eg_role">e.g. Software Engineer</string>
+    <string name="ui_cd_per_sheet_2">2 per sheet</string>
+    <string name="ui_cd_per_sheet_4">4 per sheet</string>
+    <string name="ui_cd_per_sheet_6">6 per sheet</string>
+    <string name="ui_cd_per_sheet_8">8 per sheet</string>
+    <string name="ui_cd_per_sheet_15">15 per sheet</string>
+    <string name="ui_cd_per_sheet_18">18 per sheet</string>
+    <string name="msg_all_clips_deleted">All clips deleted</string>
+    <string name="msg_clip_deleted">Clip deleted</string>
+    <string name="msg_clip_locked">Clip locked 🔒</string>
+    <string name="msg_clip_unlocked">Clip unlocked 🔓</string>
+    <string name="msg_clip_updated">Clip updated</string>
+    <string name="msg_clipboard_empty">Clipboard list is already empty</string>
+    <string name="msg_clips_cleared">Clips cleared</string>
+    <string name="msg_conversion_failed">Conversion failed. Please check the file.</string>
+    <string name="msg_converted_ok">Converted successfully!</string>
+    <string name="msg_copied">Copied to clipboard</string>
+    <string name="msg_scanner_install_failed">Couldn\'t install the scanner module. Check your connection and try again.</string>
+    <string name="msg_scanner_start_failed">Couldn\'t start the scanner. Please try again.</string>
+    <string name="msg_image_load_failed">Couldn\'t load the image</string>
+    <string name="msg_file_read_failed">Couldn\'t read the selected file</string>
+    <string name="msg_image_save_failed">Couldn\'t save the image</string>
+    <string name="msg_image_share_failed">Couldn\'t share the image</string>
+    <string name="msg_image_clip_ready">Image clip ready to print or share</string>
+    <string name="msg_image_pasted">Image pasted &amp; saved</string>
+    <string name="msg_incorrect_pin">Incorrect PIN</string>
+    <string name="msg_nothing_to_share">Nothing to share</string>
+    <string name="msg_pin_4_digits">PIN must be 4 digits</string>
+    <string name="msg_pasted_saved">Pasted &amp; saved to Clipboard</string>
+    <string name="msg_select_file_first">Please select a file first</string>
+    <string name="msg_type_paste_first">Please type or paste some text first</string>
+    <string name="msg_pin_saved">Private PIN saved</string>
+    <string name="msg_private_locked">Private clips locked 🔒</string>
+    <string name="msg_saved_gallery">Saved to Gallery</string>
+    <string name="msg_scan_cancelled">Scan cancelled or failed</string>
+    <string name="msg_share_failed">Couldn\'t share the file</string>
+    <string name="msg_no_app_open_file">No app installed to open .%1$s files — use Share instead</string>
+    <string name="msg_saved_to_clipboard">Saved to Clipboard (%1$s)</string>
+    <string name="msg_auto_clear_set">Auto-Clear: %1$s</string>
+    <string name="dlg_edit_clip">Edit Clip</string>
+    <string name="dlg_select_category">Select Category</string>
+    <string name="dlg_delete_all_clips">Delete All Clips</string>
+    <string name="dlg_auto_clear">Auto-Clear Clips</string>
+    <string name="dlg_clip_title">%1$s Clip</string>
+    <string name="dlg_unlock_private">🔒 Unlock Private Clips</string>
+    <string name="dlg_set_pin_title">🔒 Set 4-Digit Private PIN</string>
+    <string name="dlg_set_pin_msg">Protect sensitive clips with a 4-digit PIN.</string>
+    <string name="btn_unlock">Unlock</string>
+    <string name="btn_save_pin">Save PIN</string>
+    <string name="btn_delete_everything">Delete Everything</string>
+    <string name="clip_empty_title">No matching clips</string>
+    <string name="clip_empty_desc">Try a different search keyword or filter.</string>
+    <string name="clip_ready_to_paste">Ready to paste: “%1$s”</string>
+    <string name="chooser_open_file">Open %1$s</string>
+    <string name="chooser_share_file">Share %1$s</string>
+    <string name="chooser_share_image">Share Image</string>
+    <string name="chooser_share_clip">Share Clip</string>
+    <string name="chooser_send_report">Send report via…</string>
+    <string name="chooser_contact_support">Contact support via…</string>
+    <string name="dlg_delete_all_pinned_msg">Delete all unpinned clips, or everything including pinned clips?</string>
+    <string name="dlg_delete_all_msg">Are you sure you want to delete all saved clips? This can\'t be undone.</string>
+    <string name="btn_delete_unpinned">Delete Unpinned</string>
+    <string name="btn_delete_all">Delete All</string>
+    <string name="hint_enter_pin">Enter 4-digit PIN</string>
+    <string name="hint_new_pin">New 4-digit PIN</string>
+    <string name="msg_file_deleted">File deleted</string>
+    <string name="action_undo">Undo</string>
+    <string name="err_network">No internet connection. Check your network and try again.</string>
+    <string name="err_file_not_found">We couldn\'t find that file. It may have been moved or deleted.</string>
+    <string name="err_storage_full">Your device is out of storage space. Free up some space and try again.</string>
+    <string name="err_memory">This file is too large to process on your device.</string>
+    <string name="err_permission">Permission denied. Please allow access and try again.</string>
+    <string name="err_password">That password doesn\'t look right. Please try again.</string>
+    <string name="err_generic_friendly">Something went wrong. Please try again.</string>
+    <string name="err_printer_unreachable">Can\'t reach the printer. Make sure it\'s turned on and connected to the same Wi-Fi network as your phone.</string>
+    <string name="err_print_failed">The printer couldn\'t complete the job. Please try again.</string>
+    <string name="err_ai_rate">The AI service is busy right now. Please try again in a moment.</string>
+    <string name="err_timeout">The request timed out. Check your connection and try again.</string>
+    <string name="err_ai_generation">We couldn\'t generate the quiz. Please try again.</string>
+    <string name="empty_error_title">Something went wrong</string>
+    <string name="action_try_again">Try again</string>
+    <string name="empty_scanned_msg">Scan or import a document and it will show up here.</string>
+    <string name="empty_scan_now">Scan a document</string>
+    <string name="empty_photos_msg">Pick the photos you want to print or turn into a PDF.</string>
+    <string name="empty_add_photos">Add photos</string>
+    <string name="empty_contacts_msg">Your saved contacts will appear here so you can print them.</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="progress_count">%1$d of %2$d</string>
+    <string name="stage_adding_image">Adding image %1$d of %2$d…</string>
+    <string name="stage_preparing">Preparing…</string>
+    <string name="stage_saving">Saving…</string>
+    <plurals name="plural_pages">
+        <item quantity="one">%d page</item>
+        <item quantity="other">%d pages</item>
+    </plurals>
+    <plurals name="plural_copies">
+        <item quantity="one">%d copy</item>
+        <item quantity="other">%d copies</item>
+    </plurals>
+    <string name="print_sheet_title">Print</string>
+    <string name="print_option_copies">Copies</string>
+    <string name="print_option_color">Color mode</string>
+    <string name="print_color">Color</string>
+    <string name="print_bw">Black &amp; white</string>
+    <string name="print_option_pages">Pages</string>
+    <string name="print_pages_all">All</string>
+    <string name="print_pages_range">Range</string>
+    <string name="print_range_from">From</string>
+    <string name="print_range_to">To</string>
+    <string name="print_range_invalid">Enter a valid page range (1–%1$d).</string>
+    <string name="print_option_quality">Quality</string>
+    <string name="print_q_draft">Draft</string>
+    <string name="print_q_standard">Standard</string>
+    <string name="print_q_high">High</string>
+    <string name="print_printer_label">Printer</string>
+    <string name="print_no_printer">No printer selected</string>
+    <string name="print_choose_printer">Choose printer</string>
+    <string name="print_change">Change</string>
+    <string name="print_status_ready">Ready</string>
+    <string name="print_status_not_ready">Not ready</string>
+    <string name="print_button">Print</string>
+    <string name="print_summary">%1$s · %2$s · %3$s</string>
+    <string name="print_use_system">Use system print dialog</string>
+    <string name="print_stage_connecting">Connecting to printer…</string>
+    <string name="print_stage_sending">Sending page %1$d of %2$d…</string>
+    <string name="print_progress_title">Printing…</string>
+    <string name="print_success_title">Sent to %1$s</string>
+    <string name="print_success_desc">Your document is on its way. It may take a moment to start printing.</string>
+    <string name="print_done">Done</string>
+    <string name="print_view_history">View print history</string>
+    <string name="print_error_title">Couldn\'t print</string>
+    <string name="print_error_not_ready">%1$s isn\'t ready. Check for paper jams, low paper or an open cover, then try again.</string>
+    <string name="print_error_unreachable">Can\'t reach %1$s. Make sure it\'s turned on and on the same Wi-Fi network as your phone.</string>
+    <string name="print_cancelled">Printing cancelled</string>
+    <string name="print_history_title">Print history</string>
+    <string name="print_history_empty_title">No print jobs yet</string>
+    <string name="print_history_empty_msg">Documents you print will show up here.</string>
+    <string name="print_history_clear">Clear history</string>
+    <string name="print_history_cleared">Print history cleared</string>
+    <string name="print_history_sent">Sent</string>
+    <string name="print_history_failed">Failed</string>
+    <string name="print_history_again">Print again</string>
+    <string name="print_history_file_missing">The original file is no longer available.</string>
+    <string name="print_history_clear_confirm">Remove all print history from this device?</string>
+    <string name="print_history_meta">%1$s · %2$s</string>
+    <string name="cd_copies_increase">Increase copies</string>
+    <string name="cd_copies_decrease">Decrease copies</string>
+    <string name="print_document_meta">%1$s · A4</string>
+    <string name="print_history_just_now">Just now</string>
+    <string name="print_chip_checking">Checking…</string>
+    <string name="print_chip_offline">Offline</string>
+    <plurals name="plural_printers_found">
+        <item quantity="one">%d printer found</item>
+        <item quantity="other">%d printers found</item>
+    </plurals>
+    <string name="printer_sheet_subtitle">Make sure your printer is on and connected to the same Wi-Fi network as your phone.</string>
+    <string name="printer_help_title">Can\'t find your printer?</string>
+    <string name="printer_help_step1">Turn the printer on and wait until it\'s ready.</string>
+    <string name="printer_help_step2">Connect your phone to the same Wi-Fi network as the printer.</string>
+    <string name="printer_help_step3">Restart the printer, then tap Rescan.</string>
+    <string name="printer_help_step4">Still nothing? Add it with its IP address below.</string>
+    <string name="printer_ip_error">Enter a valid IP address, like 192.168.1.100</string>
+    <string name="printer_discovery_failed">Couldn\'t search for printers. Check that Wi-Fi is on and try again.</string>
+    <string name="printer_scan_none">No printers found</string>
+    <string name="printer_manual_title">Add by IP address</string>
+    <string name="printer_status_unknown_host">Status: tap to check</string>
+    <string name="msg_pinned">Pinned to top 📌</string>
+    <string name="msg_unpinned">Unpinned</string>
+    <string name="onboarding_step">STEP %1$d OF %2$d</string>
+    <string name="onboarding_badge_1">HD 300 DPI</string>
+    <string name="onboarding_badge_2">READY · 5G</string>
+    <string name="onboarding_badge_3">AI READY</string>
+    <string name="onboarding_chip_auto_edge">Auto-Edge Detect</string>
+    <string name="onboarding_chip_ocr">OCR Extraction</string>
+    <string name="onboarding_chip_discovery">Auto-Discovery</string>
+    <string name="onboarding_chip_models">5,000+ Models</string>
+    <string name="onboarding_chip_esign">E-Sign &amp; Encrypt</string>
+    <string name="onboarding_chip_ai_pdf">AI PDF Assistant</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_1_title">Scan anything\nin seconds</string>
+    <string name="onboarding_1_desc">Point your camera at a document. We find the edges, correct distortion, and clean it up automatically in crystal clarity.</string>
+    <string name="onboarding_2_title">Print wirelessly</string>
+    <string name="onboarding_2_desc">Connect to any Wi-Fi or AirPrint™ printer and print documents, photos, and web pages with a single tap.</string>
+    <string name="onboarding_3_title">Everything PDF</string>
+    <string name="onboarding_3_desc">Convert, merge, sign, and protect PDFs, with built-in AI tools to summarize contracts and generate instant quizzes.</string>
+    <string name="cd_page_indicator">Page %1$d of %2$d</string>
+    <string name="perm_continue">Continue</string>
+    <string name="perm_not_now">Not now</string>
+    <string name="perm_open_settings">Open Settings</string>
+    <string name="perm_denied_title">Permission needed</string>
+    <string name="perm_camera_title">Allow camera access</string>
+    <string name="perm_camera_msg">We use the camera only to take photos of what you want to print. Nothing is uploaded.</string>
+    <string name="perm_camera_denied">To take photos, allow camera access in Settings.</string>
+    <string name="perm_contacts_title">Allow contacts access</string>
+    <string name="perm_contacts_msg">We read your contacts only on this device so you can pick the ones to print. They are never uploaded.</string>
+    <string name="perm_contacts_denied">To print contacts, allow contacts access in Settings.</string>
+    <plurals name="plural_selected">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+    <plurals name="plural_files_deleted">
+        <item quantity="one">%d file deleted</item>
+        <item quantity="other">%d files deleted</item>
+    </plurals>
+    <string name="files_search_hint">Search documents</string>
+    <string name="files_sort_title">Sort by</string>
+    <string name="sort_newest">Newest first</string>
+    <string name="sort_oldest">Oldest first</string>
+    <string name="sort_name">Name (A–Z)</string>
+    <string name="sort_size">Largest first</string>
+    <string name="files_no_results_title">No matching documents</string>
+    <string name="files_no_results_msg">Try a different name.</string>
+    <string name="rename_hint">File name</string>
+    <string name="err_name_empty">Enter a file name.</string>
+    <string name="err_name_invalid">Names can\'t contain: / : * ? &lt; &gt; |</string>
+    <string name="err_name_exists">A file with this name already exists.</string>
+    <string name="msg_renamed">File renamed</string>
+    <string name="action_more">More</string>
+    <string name="action_cancel_selection">Cancel selection</string>
+    <string name="coach_crop_edges">Tip: drag the corners to fit the edges of your document.</string>
+    <string name="coach_crop_photo">Tip: drag the corners to choose the part you want to keep.</string>
+    <string name="email_body_report">Please describe the problem here:\n\n\n—\nApp version: %1$s\nDevice: %2$s\nAndroid: %3$s</string>
+    <string name="err_pdf_protected">This PDF is password protected and can\'t be edited.</string>
+    <string name="err_edit_failed">Couldn\'t apply that change. Your PDF was not modified.</string>
+    <plurals name="plural_files_saved">
+        <item quantity="one">%d file saved</item>
+        <item quantity="other">%d files saved</item>
+    </plurals>
+    <plurals name="plural_pages_added">
+        <item quantity="one">%d page added</item>
+        <item quantity="other">%d pages added</item>
+    </plurals>
+    <string name="pe_edit">Edit</string>
+    <string name="pe_title">Edit PDF</string>
+    <string name="pe_done">Done</string>
+    <string name="pe_tab_pages">Pages</string>
+    <string name="pe_tab_annotate">Annotate</string>
+    <string name="pe_tab_preview">Preview</string>
+    <string name="pe_tab_reader">Reader</string>
+    <string name="pe_tab_files">Files</string>
+    <string name="pe_tool_select">Select</string>
+    <string name="pe_tool_signature">Signature</string>
+    <string name="pe_tool_draw">Draw</string>
+    <string name="pe_tool_highlight">Highlight</string>
+    <string name="pe_tool_underline">Underline</string>
+    <string name="pe_tool_strikeout">Strikeout</string>
+    <string name="pe_tool_text">Text</string>
+    <string name="pe_hint_select">Tap an item to move or resize it</string>
+    <string name="pe_hint_draw">Draw with your finger</string>
+    <string name="pe_hint_mark">Drag across the text you want to mark</string>
+    <string name="pe_hint_text">Tap on the page where you want to add text</string>
+    <string name="pe_guide_tap_page_text">Tap on the page where you want to add text</string>
+    <string name="pe_guide_tap_page_signature">Tap on the page where you want to add your signature</string>
+    <string name="pe_guide_move_resize">Drag to move • Drag corner handle to resize</string>
+    <string name="pe_color">Color: %1$s</string>
+    <string name="pe_color_black">Black</string>
+    <string name="pe_color_red">Red</string>
+    <string name="pe_color_blue">Blue</string>
+    <string name="pe_color_green">Green</string>
+    <string name="pe_color_yellow">Yellow</string>
+    <string name="pe_color_orange">Orange</string>
+    <string name="pe_undo">Undo</string>
+    <string name="pe_redo">Redo</string>
+    <string name="pe_text_title">Add text</string>
+    <string name="pe_text_hint">Your text</string>
+    <string name="pe_text_latin">Only Latin letters, numbers and symbols are supported in added text.</string>
+    <string name="pe_text_empty">Type something first.</string>
+    <string name="pe_add_button">Add</string>
+    <string name="pe_sig_title">Create your signature</string>
+    <string name="pe_sig_hint">Sign inside the box</string>
+    <string name="pe_sig_clear">Clear</string>
+    <string name="pe_sig_use">Use signature</string>
+    <string name="pe_sig_empty">Draw your signature first.</string>
+    <string name="pe_pages_split">Split PDF</string>
+    <string name="pe_pages_add">Add Page</string>
+    <string name="pe_pages_merge">Merge PDF</string>
+    <string name="pe_pages_reorder">Reorder</string>
+    <string name="pe_page_edit">Edit</string>
+    <string name="pe_page_rotate_right">Rotate right</string>
+    <string name="pe_page_rotate_left">Rotate left</string>
+    <string name="pe_page_duplicate">Duplicate</string>
+    <string name="pe_page_extract">Extract as new PDF</string>
+    <string name="pe_page_annotate">Annotate this page</string>
+    <string name="pe_page_delete">Delete page</string>
+    <string name="pe_page_label">Page %1$d</string>
+    <string name="pe_cannot_delete_last">A PDF needs at least one page.</string>
+    <string name="pe_add_title">Add a page</string>
+    <string name="pe_add_after">It will be inserted after page %1$d.</string>
+    <string name="pe_add_end">It will be added at the end.</string>
+    <string name="pe_add_blank">Blank page</string>
+    <string name="pe_add_blank_desc">Same size as the neighboring page</string>
+    <string name="pe_add_photo">From photo</string>
+    <string name="pe_add_photo_desc">Fit a picture onto a new A4 page</string>
+    <string name="pe_split_title">Split PDF</string>
+    <string name="pe_split_range">Extract a page range</string>
+    <string name="pe_split_range_desc">Save the pages you choose as a new PDF</string>
+    <string name="pe_split_all">Split into single pages</string>
+    <string name="pe_split_all_desc">One PDF for every page</string>
+    <string name="pe_split_range_hint">Pages, e.g. 2-4</string>
+    <string name="pe_range_invalid">Enter pages like 2-4 (1–%1$d).</string>
+    <string name="pe_extract_done">New PDF saved to Scanned</string>
+    <string name="pe_merge_none">No pages were added.</string>
+    <string name="pe_reorder_banner">Drag pages to reorder them</string>
+    <string name="pe_reorder_apply">Apply</string>
+    <string name="pe_preview_note">This is how your PDF will look when saved</string>
+    <string name="pe_reader_empty_title">No text found</string>
+    <string name="pe_reader_empty_msg">This PDF looks scanned (only images), so there is no text to read.</string>
+    <string name="pe_reader_smaller">Smaller text</string>
+    <string name="pe_reader_larger">Larger text</string>
+    <string name="pe_files_size">Size</string>
+    <string name="pe_files_pages">Pages</string>
+    <string name="pe_files_modified">Modified</string>
+    <string name="pe_files_unsaved">You have unsaved changes</string>
+    <string name="pe_files_all_saved">No unsaved changes</string>
+    <string name="pe_files_save">Save changes</string>
+    <string name="pe_files_save_copy">Save as a copy</string>
+    <string name="pe_files_copy_title">Save a copy</string>
+    <string name="pe_saved">Changes saved</string>
+    <string name="pe_saved_copy">Copy saved to Scanned</string>
+    <string name="pe_discard_title">Discard changes?</string>
+    <string name="pe_discard_msg">Your edits to this PDF haven\'t been saved.</string>
+    <string name="pe_discard_save">Save</string>
+    <string name="pe_discard_discard">Discard</string>
+    <string name="pe_discard_keep">Keep editing</string>
+    <string name="pe_working">Working…</string>
+    <string name="pe_sig_use_previous">Use previous signature</string>
+    <string name="pe_save_title">Save your changes?</string>
+    <string name="pe_save_msg">Choose how to keep the edits you made to this PDF.</string>
+    <string name="pe_extract_button">Extract</string>
+    <string name="pe_pages_watermark">Watermark</string>
+    <string name="pe_wm_title">Add watermark</string>
+    <string name="pe_wm_text_hint">Watermark text</string>
+    <string name="pe_wm_size">Size</string>
+    <string name="pe_wm_opacity">Opacity</string>
+    <string name="pe_wm_rotation">Rotation</string>
+    <string name="pe_wm_color">Color</string>
+    <string name="pe_wm_position">Position</string>
+    <string name="pe_wm_apply">Apply to all pages</string>
+    <string name="pe_wm_text_invalid">Use Latin letters, numbers and common symbols only.</string>
+    <string name="pe_wm_done">Watermark added to all pages</string>
+    <string name="pe_sig_import">Import from photo</string>
+    <string name="pe_sig_import_failed">Couldn\'t read that image.</string>
+
+    <string name="pdf_download">Download</string>
+    <string name="splash_version">Version %1$s</string>
+</resources>

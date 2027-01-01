@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Glassmorphism colour tokens. Light values live in values/, dark values in values-night/. -->
+<resources>
+
+    <!-- Background gradient and glow -->
+    <color name="glass_bg_start">#101A40</color>
+    <color name="glass_bg_center">#0A0F26</color>
+    <color name="glass_bg_end">#1B1246</color>
+    <color name="glass_glow_primary">#8C2563EB</color>
+    <color name="glass_glow_secondary">#806D3BEB</color>
+    <color name="glass_glow_clear">#002563EB</color>
+
+    <!-- Frosted surfaces, lightest to heaviest -->
+    <color name="glass_surface">#1FFFFFFF</color>
+    <color name="glass_surface_sheen">#33FFFFFF</color>
+    <color name="glass_surface_subtle">#14FFFFFF</color>
+    <color name="glass_cell">#14FFFFFF</color>
+    <color name="glass_cell_border">#1FFFFFFF</color>
+    <color name="glass_surface_strong">#F2161D3A</color>
+    <color name="glass_bar">#591B2340</color>
+    <color name="glass_bar_fallback">#FA1A2242</color>
+    <color name="glass_pressed">#33A5B4FC</color>
+
+    <!-- Borders and shadows -->
+    <color name="glass_border">#33FFFFFF</color>
+    <color name="glass_border_subtle">#1FFFFFFF</color>
+    <color name="glass_edge">#00000000</color>
+    <color name="glass_shadow">#66000000</color>
+
+    <!-- Accent tints -->
+    <color name="glass_accent_tint">#99263A78</color>
+    <color name="glass_accent_tint_end">#99352F78</color>
+    <color name="glass_selected">#CC26376F</color>
+    <color name="glass_selected_border">#60A5FA</color>
+    <color name="glass_input">#1AFFFFFF</color>
+    <color name="glass_input_border">#40FFFFFF</color>
+    <color name="glass_disabled">#66303A5E</color>
+    <color name="glass_on_disabled">#8C99BD</color>
+
+    <!-- Gradients on filled controls: dark enough for white labels in both themes -->
+    <color name="glass_primary_end">#6157E8</color>
+
+    <!-- Category accents -->
+    <color name="accent_blue">#7DB4FF</color>
+    <color name="accent_teal">#5EEAD4</color>
+    <color name="accent_orange">#FDBA74</color>
+    <color name="accent_violet">#C4B5FD</color>
+    <color name="accent_green">#86EFAC</color>
+    <color name="accent_blue_tint">#3360A5FA</color>
+    <color name="accent_teal_tint">#332DD4BF</color>
+    <color name="accent_orange_tint">#33FB923C</color>
+    <color name="accent_violet_tint">#33A78BFA</color>
+    <color name="accent_green_tint">#3322C55E</color>
+
+    <!-- Brand splash (white artwork and text in both themes) -->
+    <color name="splash_top">#1B2A63</color>
+    <color name="splash_upper">#151D4B</color>
+    <color name="splash_lower">#0F1434</color>
+    <color name="splash_bottom">#0B1024</color>
+
+    <!-- Glass panes (GlassDrawable): body, light on the upper part, rim -->
+    <color name="glass_pane_start">#29FFFFFF</color>
+    <color name="glass_pane_end">#12FFFFFF</color>
+    <color name="glass_pane_sheen">#14FFFFFF</color>
+    <color name="glass_rim_bright">#8CFFFFFF</color>
+    <color name="glass_rim_dim">#1FFFFFFF</color>
+    <color name="glass_glow_tertiary">#59C02688</color>
+    <color name="glass_glow_tertiary_clear">#00C02688</color>
+    <color name="glass_glow_secondary_clear">#006D3BEB</color>
+    <color name="glass_glow_cyan">#590891B2</color>
+    <color name="glass_glow_cyan_clear">#000891B2</color>
+    <color name="glass_sheet">#F2161D3A</color>
+</resources>

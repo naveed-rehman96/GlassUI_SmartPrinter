@@ -1,0 +1,16 @@
+{
+  "Printables": [
+    { "name": "Holiday Cards",   "count": 10 },
+    { "name": "Math for Kids",   "count": 10 },
+    { "name": "Mothers Day",     "count": 10 },
+    { "name": "Notes and Essay", "count": 10 },
+    { "name": "Quotations",      "count": 10 }
+  ],
+  "Labels": [
+    { "name": "Easter",         "count": 15 },
+    { "name": "Halloween",      "count": 15 },
+    { "name": "New Year",       "count": 15 },
+    { "name": "School",         "count": 15 },
+    { "name": "Valentines Day", "count": 15 }
+  ]
+}

@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical">
+
+    <!-- Toolbar -->
+    <LinearLayout
+        style="@style/Widget.Glass.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="58dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="8dp"
+        android:paddingEnd="16dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_back"
+            android:padding="12dp"
+            android:contentDescription="@string/add_signature" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/new_note"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold"
+            android:textColor="@color/colorTextPrimary"
+            android:layout_marginStart="6dp" />
+
+
+    </LinearLayout>
+
+    <!-- Title input -->
+    <EditText
+        android:id="@+id/et_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/ui_hint_note_title"
+        android:textSize="@dimen/text_title_large"
+        android:textStyle="bold"
+        android:textColor="@color/colorTextPrimary"
+        android:textColorHint="@color/colorTextHint"
+        android:padding="16dp"
+        android:background="@android:color/transparent"
+        android:inputType="textCapSentences"
+        android:maxLines="2"
+        android:imeOptions="actionNext" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/colorBorder" />
+
+    <!-- Formatting toolbar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:background="@color/glass_surface"
+        android:gravity="center_vertical">
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:overScrollMode="never"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:paddingHorizontal="10dp"
+                android:gravity="center_vertical">
+
+                <!-- Bold -->
+                <TextView
+                    android:id="@+id/btn_bold"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:text="B"
+                    android:textSize="@dimen/text_body_large"
+                    android:textStyle="bold"
+                    android:textColor="@color/format_btn_text"
+                    android:gravity="center"
+                    android:background="@drawable/bg_format_btn"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginEnd="2dp" />
+
+                <!-- Italic -->
+                <TextView
+                    android:id="@+id/btn_italic"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:text="I"
+                    android:textSize="@dimen/text_body_large"
+                    android:textStyle="italic"
+                    android:textColor="@color/format_btn_text"
+                    android:gravity="center"
+                    android:background="@drawable/bg_format_btn"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginEnd="2dp" />
+
+                <!-- Underline — text set in code with UnderlineSpan -->
+                <TextView
+                    android:id="@+id/btn_underline"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:text="U"
+                    android:textSize="@dimen/text_body_large"
+                    android:textColor="@color/format_btn_text"
+                    android:gravity="center"
+                    android:background="@drawable/bg_format_btn"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginEnd="8dp" />
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="24dp"
+                    android:background="@color/colorBorder"
+                    android:layout_marginEnd="8dp" />
+
+                <!-- Size S -->
+                <TextView
+                    android:id="@+id/btn_size_s"
+                    android:layout_width="32dp"
+                    android:layout_height="36dp"
+                    android:text="S"
+                    android:textSize="@dimen/text_micro"
+                    android:textColor="@color/format_btn_text"
+                    android:gravity="center"
+                    android:background="@drawable/bg_format_btn"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginEnd="2dp" />
+
+                <!-- Size M -->
+                <TextView
+                    android:id="@+id/btn_size_m"
+                    android:layout_width="32dp"
+                    android:layout_height="36dp"
+                    android:text="M"
+                    android:textSize="@dimen/text_body"
+                    android:textColor="@color/format_btn_text"
+                    android:gravity="center"
+                    android:background="@drawable/bg_format_btn"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginEnd="2dp" />
+
+                <!-- Size L -->
+                <TextView
+                    android:id="@+id/btn_size_l"
+                    android:layout_width="32dp"
+                    android:layout_height="36dp"
+                    android:text="L"
+                    android:textSize="@dimen/text_title"
+                    android:textStyle="bold"
+                    android:textColor="@color/format_btn_text"
+                    android:gravity="center"
+                    android:background="@drawable/bg_format_btn"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginEnd="10dp" />
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="24dp"
+                    android:background="@color/colorBorder"
+                    android:layout_marginEnd="10dp" />
+
+                <!-- Color swatches (backgrounds set in code for selection ring) -->
+                <View
+                    android:id="@+id/swatch_black"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginEnd="6dp" />
+
+                <View
+                    android:id="@+id/swatch_red"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginEnd="6dp" />
+
+                <View
+                    android:id="@+id/swatch_blue"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginEnd="6dp" />
+
+                <View
+                    android:id="@+id/swatch_green"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginEnd="6dp" />
+
+                <View
+                    android:id="@+id/swatch_purple"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginEnd="4dp" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+
+    <!-- Divider below toolbar -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/colorBorder" />
+
+    <!-- Note body -->
+    <EditText
+        android:id="@+id/et_note"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:hint="@string/start_typing_your_note"
+        android:textSize="@dimen/text_body_large"
+        android:textColor="@color/colorTextPrimary"
+        android:textColorHint="@color/colorTextHint"
+        android:padding="16dp"
+        android:autofillHints="name"
+        android:background="@android:color/transparent"
+        android:inputType="textMultiLine|textCapSentences"
+        android:gravity="top|start"
+        android:overScrollMode="never"
+        android:scrollbars="vertical" />
+
+    <!-- Bottom action bar -->
+    <LinearLayout
+        style="@style/Widget.Glass.BottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="20dp">
+
+        <Button
+            android:stateListAnimator="@animator/glass_press"
+            app:backgroundTint="@null"
+            android:id="@+id/btnConvert"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="@string/btn_convert_pdf_preview"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_subtitle"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:background="@drawable/glass_button_primary" />
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

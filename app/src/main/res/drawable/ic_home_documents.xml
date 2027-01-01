@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Background: Royal Blue -->
+    <path android:fillColor="#1E88E5"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Paper body (top-right corner cut) -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M12,11L30,11L37,18L37,39Q37,41 35,41L13,41Q11,41 11,39L11,12Q11,11 12,11Z"/>
+    <!-- Folded corner fill (bg colour) -->
+    <path android:fillColor="#1E88E5"
+        android:pathData="M30,11L37,18L30,18Z"/>
+    <!-- Fold crease shadow -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.3"
+        android:pathData="M30,11L30,18L37,18Z"/>
+    <!-- Text line 1 -->
+    <path android:fillColor="#1E88E5" android:fillAlpha="0.45"
+        android:pathData="M15,23L33,23L33,24.5L15,24.5Z"/>
+    <!-- Text line 2 -->
+    <path android:fillColor="#1E88E5" android:fillAlpha="0.45"
+        android:pathData="M15,27.5L33,27.5L33,29L15,29Z"/>
+    <!-- Text line 3 -->
+    <path android:fillColor="#1E88E5" android:fillAlpha="0.45"
+        android:pathData="M15,32L33,32L33,33.5L15,33.5Z"/>
+    <!-- Text line 4 (short) -->
+    <path android:fillColor="#1E88E5" android:fillAlpha="0.3"
+        android:pathData="M15,36.5L25,36.5L25,38L15,38Z"/>
+</vector>

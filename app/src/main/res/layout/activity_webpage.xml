@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Toolbar -->
+    <LinearLayout
+        style="@style/Widget.Glass.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="58dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_back"
+            android:contentDescription="@string/cd_back"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/tv_page_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/ui_loading"
+            android:textSize="@dimen/text_subtitle"
+            android:textStyle="bold"
+            android:textColor="@color/colorTextPrimary"
+            android:layout_marginHorizontal="12dp"
+            android:ellipsize="end"
+            android:maxLines="1" />
+    </LinearLayout>
+
+    <!-- URL bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="10dp">
+
+        <EditText
+            android:id="@+id/et_url"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:background="@drawable/glass_card_background"
+            android:paddingHorizontal="14dp"
+            android:hint="@string/hint_enter_url"
+            android:inputType="textUri"
+            android:imeOptions="actionGo"
+            android:maxLines="1"
+            android:textSize="@dimen/text_body" />
+
+        <TextView
+            android:stateListAnimator="@animator/glass_press"
+            android:id="@+id/btn_go"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:text="@string/go"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingHorizontal="18dp"
+            android:background="@drawable/glass_button_primary" />
+    </LinearLayout>
+
+    <!-- Conversion options -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingBottom="8dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <TextView
+                android:id="@+id/chip_page_a4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/page_size_a4"
+                android:textSize="@dimen/text_caption"
+                android:padding="8dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/glass_chip_selected"
+                android:textColor="@color/white" />
+
+            <TextView
+                android:id="@+id/chip_page_letter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/page_size_letter"
+                android:textSize="@dimen/text_caption"
+                android:padding="8dp"
+                android:layout_marginEnd="14dp"
+                android:background="@drawable/glass_chip_unselected"
+                android:textColor="@color/colorTextPrimary" />
+
+            <TextView
+                android:id="@+id/chip_portrait"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/orientation_portrait"
+                android:textSize="@dimen/text_caption"
+                android:padding="8dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/glass_chip_selected"
+                android:textColor="@color/white" />
+
+            <TextView
+                android:id="@+id/chip_landscape"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/orientation_landscape"
+                android:textSize="@dimen/text_caption"
+                android:padding="8dp"
+                android:layout_marginEnd="14dp"
+                android:background="@drawable/glass_chip_unselected"
+                android:textColor="@color/colorTextPrimary" />
+
+            <TextView
+                android:id="@+id/chip_include_images"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/include_images"
+                android:textSize="@dimen/text_caption"
+                android:padding="8dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/glass_chip_selected"
+                android:textColor="@color/white" />
+
+            <TextView
+                android:id="@+id/chip_page_numbers"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/page_numbers"
+                android:textSize="@dimen/text_caption"
+                android:padding="8dp"
+                android:background="@drawable/glass_chip_unselected"
+                android:textColor="@color/colorTextPrimary" />
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Progress bar while page loads -->
+    <ProgressBar
+        android:id="@+id/web_progress"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:max="100"
+        android:progress="0"
+        android:visibility="visible" />
+
+    <!-- WebView -->
+    <WebView
+        android:id="@+id/web_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Bottom bar: progress + print button -->
+
+
+    <LinearLayout
+        style="@style/Widget.Glass.BottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="12dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="10dp">
+
+        <ProgressBar
+            android:id="@+id/progress_pdf"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:indeterminate="true"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="15dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:stateListAnimator="@animator/glass_press"
+                app:backgroundTint="@null"
+                android:id="@+id/btn_export_txt"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/glass_button_outlined"
+                android:text="@string/export_txt"
+                android:textColor="@color/colorPrimary"
+                android:textSize="@dimen/text_small"
+                android:textAllCaps="false"
+                android:paddingHorizontal="14dp" />
+
+            <Button
+                android:stateListAnimator="@animator/glass_press"
+                app:backgroundTint="@null"
+                android:id="@+id/btn_print_webpage"
+                android:layout_width="0dp"
+                android:layout_height="54dp"
+                android:layout_weight="1"
+                android:background="@drawable/glass_button_primary"
+                android:text="@string/print_webpage"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_subtitle"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:drawableStart="@drawable/ic_print"
+                android:drawablePadding="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

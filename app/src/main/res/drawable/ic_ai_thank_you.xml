@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Background: Crimson Pink -->
+    <path android:fillColor="#AD1457"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Card body -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M5,11L43,11Q45,11 45,13L45,39Q45,41 43,41L5,41Q3,41 3,39L3,13Q3,11 5,11Z"/>
+    <!-- Top header strip (tinted) -->
+    <path android:fillColor="#AD1457" android:fillAlpha="0.14"
+        android:pathData="M3,13Q3,11 5,11L43,11Q45,11 45,13L45,20L3,20Z"/>
+    <!-- Header fold line -->
+    <path android:fillColor="#AD1457" android:fillAlpha="0.22"
+        android:pathData="M3,20L45,20L45,21L3,21Z"/>
+    <!-- "Thank You" title lines (in header) -->
+    <path android:fillColor="#AD1457" android:fillAlpha="0.55"
+        android:pathData="M12,13.5L36,13.5L36,15L12,15Z"/>
+    <path android:fillColor="#AD1457" android:fillAlpha="0.3"
+        android:pathData="M17,16.5L31,16.5L31,18L17,18Z"/>
+    <!-- Heart shape (centered in lower card) -->
+    <path android:fillColor="#AD1457"
+        android:pathData="M24,37L11,27Q9,21 14,19Q19,17 24,23Q29,17 34,19Q39,21 37,27Z"/>
+    <!-- Heart inner highlight -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.22"
+        android:pathData="M24,34L14,26Q13,22 17,21Q21,20 24,25Q27,20 31,21Q35,22 34,26Z"/>
+    <!-- Small stars / sparkles around heart -->
+    <path android:fillColor="#AD1457" android:fillAlpha="0.5"
+        android:pathData="M8,25L8.8,27.5L11,25L8.8,22.5Z"/>
+    <path android:fillColor="#AD1457" android:fillAlpha="0.5"
+        android:pathData="M40,25L40.8,27.5L43,25L40.8,22.5Z"/>
+</vector>

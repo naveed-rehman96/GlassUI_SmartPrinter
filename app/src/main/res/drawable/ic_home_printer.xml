@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Background: Teal/Cyan -->
+    <path android:fillColor="#00ACC1"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Input paper (above body) -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.7"
+        android:pathData="M17,10L31,10L31,21L17,21Z"/>
+    <!-- Printer body -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M8,21L40,21Q42,21 42,23L42,33Q42,35 40,35L8,35Q6,35 6,33L6,23Q6,21 8,21Z"/>
+    <!-- Paper slot -->
+    <path android:fillColor="#00ACC1" android:fillAlpha="0.2"
+        android:pathData="M13,27L35,27L35,28.5L13,28.5Z"/>
+    <!-- Green status LED -->
+    <path android:fillColor="#4CAF50"
+        android:pathData="M31,25A2,2 0,1,0 35,25A2,2 0,1,0 31,25Z"/>
+    <!-- Secondary LED (off) -->
+    <path android:fillColor="#00ACC1" android:fillAlpha="0.35"
+        android:pathData="M36,25A1.5,1.5 0,1,0 39,25A1.5,1.5 0,1,0 36,25Z"/>
+    <!-- Output paper (below body) -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.85"
+        android:pathData="M17,34L31,34L31,42Q31,43.5 29.5,43.5L18.5,43.5Q17,43.5 17,42Z"/>
+</vector>

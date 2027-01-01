@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/editor_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Top bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@color/editor_surface_solid"
+            android:paddingStart="4dp"
+            android:paddingEnd="12dp">
+
+            <ImageButton
+                android:id="@+id/btn_back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/glass_editor_button"
+                android:src="@drawable/ic_back"
+                app:tint="@color/editor_text"
+                android:contentDescription="@string/cd_back"
+                android:padding="12dp" />
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="@string/scan_pages_title"
+                android:textColor="@color/editor_text"
+                android:textSize="@dimen/text_title"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/btn_add_more"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_splash_chip"
+                android:gravity="center"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:text="@string/scan_add_more"
+                android:textColor="@color/editor_text"
+                android:textSize="@dimen/text_caption"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Page count sub-header -->
+        <TextView
+            android:id="@+id/tv_page_count"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/editor_surface_solid"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:text="0 pages"
+            android:textColor="@color/editor_text_muted"
+            android:textSize="@dimen/text_caption" />
+
+        <!-- Pages grid -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_pages"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:padding="4dp" />
+
+        <!-- Bottom action bar: three small/medium buttons side by side -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@color/editor_surface_solid"
+            android:padding="10dp">
+
+            <Button
+                android:id="@+id/btn_save_images"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:paddingHorizontal="2dp"
+                android:text="@string/scan_save_all_images"
+                android:textColor="@color/editor_text"
+                android:textSize="@dimen/text_micro"
+                android:textAllCaps="false"
+                android:backgroundTint="@color/editor_surface" />
+
+            <Button
+                android:id="@+id/btn_save_pdf"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="4dp"
+                android:paddingHorizontal="2dp"
+                android:text="@string/scan_save_all_pdf"
+                android:textColor="@color/editor_text"
+                android:textSize="@dimen/text_micro"
+                android:textAllCaps="false"
+                android:backgroundTint="@color/colorPrimaryDark" />
+
+            <Button
+                android:id="@+id/btn_convert_pdf"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:paddingHorizontal="2dp"
+                android:text="@string/cat_convert_to_pdf"
+                android:textColor="@color/editor_text"
+                android:textSize="@dimen/text_micro"
+                android:textAllCaps="false"
+                android:backgroundTint="@color/fbSuccess" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Export progress overlay (centered) -->
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+</FrameLayout>

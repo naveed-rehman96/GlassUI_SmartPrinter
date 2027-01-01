@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+<item android:state_checked="true">
+<layer-list>
+<item android:left="6dp" android:top="6dp" android:right="6dp" android:bottom="6dp">
+<shape android:shape="rectangle">
+    <solid android:color="@color/glass_accent_tint" />
+    <stroke android:width="@dimen/glass_stroke" android:color="@color/glass_border_subtle" />
+    <corners android:radius="@dimen/radius_card" />
+</shape>
+</item>
+</layer-list>
+</item>
+<item>
+<ripple android:color="@color/glass_pressed">
+<item>
+<shape android:shape="rectangle">
+    <solid android:color="@color/transparent" />
+</shape>
+</item>
+<item android:id="@android:id/mask">
+<shape android:shape="rectangle">
+    <solid android:color="@color/white" />
+    <corners android:radius="@dimen/radius_card" />
+</shape>
+</item>
+</ripple>
+</item>
+</selector>

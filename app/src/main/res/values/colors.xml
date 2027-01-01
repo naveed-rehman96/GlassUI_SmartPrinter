@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Semantic palette. Overridden for dark in values-night/colors.xml; glass surfaces are in glass_tokens.xml. -->
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="colorPrimary">#2563EB</color>
+    <color name="colorPrimaryDark">#2459DB</color>
+    <color name="colorGradientStart">@color/glass_primary_start</color>
+    <color name="colorGradientEnd">@color/glass_primary_end</color>
+    <color name="colorSecondary">#6366F1</color>
+    <color name="colorBackground">#EAF2FF</color>
+    <color name="colorSurface">#F8FBFF</color>
+    <color name="colorSurfaceVariant">#E8EFFC</color>
+    <color name="colorTextPrimary">#172554</color>
+    <color name="colorTextSecondary">#43516A</color>
+    <color name="colorTextHint">#54627A</color>
+    <color name="colorBorder">#CBD8EE</color>
+    <color name="colorDivider">#D5E0F2</color>
+    <color name="colorNavUnselected">#43516A</color>
+    <color name="colorNavSelected">#1D4FD0</color>
+    <color name="colorChipTextUnselected">#33436B</color>
+    <color name="colorProgressTrack">#D3DFF5</color>
+    <color name="colorError">#D32F2F</color>
+    <color name="colorWarning">#B45309</color>
+    <color name="colorSuccess">#15803D</color>
+    <color name="colorOnSurface">#172554</color>
+    <color name="colorOnSurfaceVariant">#43516A</color>
+    <color name="colorPrimaryContainer">#DBE7FF</color>
+    <color name="colorOnPrimaryContainer">#1E3A8A</color>
+    <color name="colorSuccessContainer">#D9F5E3</color>
+    <color name="colorErrorContainer">#FDE3E3</color>
+    <color name="colorWarningContainer">#FFEFD6</color>
+    <color name="colorScrim">#66172554</color>
+    <color name="colorPaper">#FFFFFF</color>
+    <color name="colorShimmerBase">#B3DCE6F7</color>
+    <color name="colorShimmerHighlight">#F2FFFFFF</color>
+    <color name="pastelMint">#D9F7EF</color>
+    <color name="pastelPeach">#FFEFDC</color>
+    <color name="pastelLavender">#E8E4FF</color>
+    <color name="pastelRose">#FFE3E9</color>
+    <color name="pastelGreen">#DDF8E6</color>
+    <color name="pastelBlue">#DFEAFF</color>
+    <color name="fbSuccess">#15803D</color>
+    <color name="fbError">#C62828</color>
+    <color name="fbWarning">#B45309</color>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="200dp"
+    android:layout_margin="4dp"
+    android:background="@color/editor_surface_solid"
+    android:foreground="?attr/selectableItemBackground">
+
+    <ImageView
+        android:id="@+id/iv_page"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/ui_cd_scanned_page" />
+
+    <!-- Delete button -->
+    <TextView
+        android:id="@+id/btn_delete"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="5dp"
+        android:background="@drawable/bg_delete_badge"
+        android:gravity="center"
+        android:text="✕"
+        android:textColor="@color/editor_text"
+        android:textSize="@dimen/text_micro"
+        android:textStyle="bold" />
+
+    <!-- Page number badge -->
+    <TextView
+        android:id="@+id/tv_page_num"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_margin="5dp"
+        android:background="@drawable/bg_page_num_badge"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+        android:text="1"
+        android:textColor="@color/editor_text"
+        android:textSize="@dimen/text_micro"
+        android:textStyle="bold" />
+
+</RelativeLayout>

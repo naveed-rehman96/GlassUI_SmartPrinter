@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    tools:context=".presentation.photos.PhotosActivity">
+
+    <!-- Toolbar -->
+    <LinearLayout
+        style="@style/Widget.Glass.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="58dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_back"
+            android:contentDescription="@string/app_name"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/tv_photo_count"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/photos"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold"
+            android:textColor="@color/colorTextPrimary"
+            android:layout_marginStart="12dp" />
+
+        <TextView
+            android:stateListAnimator="@animator/glass_press"
+            android:id="@+id/btn_add_photos"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="@string/add"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="@dimen/text_body"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:background="@drawable/glass_button_primary" />
+    </LinearLayout>
+
+    <!-- Empty state -->
+    <com.glassprint.scanner.app.util.ui.EmptyStateView
+        android:id="@+id/layout_empty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:visibility="visible"
+        app:esvActionText="@string/empty_add_photos"
+        app:esvIcon="@drawable/ic_gallery"
+        app:esvMessage="@string/empty_photos_msg"
+        app:esvTitle="@string/ui_empty_photos_selected" />
+
+    <!-- Photos RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_photos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="3dp"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:visibility="gone" />
+
+    <!-- Bottom bar: progress + convert button -->
+    <LinearLayout
+        style="@style/Widget.Glass.BottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="16dp">
+
+        <ProgressBar
+            android:id="@+id/progress_converting"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:indeterminate="true"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:stateListAnimator="@animator/glass_press"
+            app:backgroundTint="@null"
+            android:id="@+id/btn_convert_print"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/glass_button_primary"
+            android:text="@string/btn_convert_print_pdf"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_subtitle"
+            android:textStyle="bold"
+            android:textAllCaps="false" />
+    </LinearLayout>
+
+
+
+
+</LinearLayout>

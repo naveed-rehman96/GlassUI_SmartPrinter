@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ───────── Typography ───────── -->
+    <style name="TextAppearance.Glass.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/jakarta</item>
+        <item name="android:fontFamily">@font/jakarta</item>
+        <item name="android:textSize">@dimen/text_headline</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Glass.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/jakarta</item>
+        <item name="android:fontFamily">@font/jakarta</item>
+        <item name="android:textSize">@dimen/text_title_large</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Glass.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/jakarta</item>
+        <item name="android:fontFamily">@font/jakarta</item>
+        <item name="android:textSize">@dimen/text_subtitle</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Glass.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/jakarta</item>
+        <item name="android:fontFamily">@font/jakarta</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Glass.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/jakarta</item>
+        <item name="android:fontFamily">@font/jakarta</item>
+        <item name="android:textSize">@dimen/text_body_large</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Glass.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/jakarta</item>
+        <item name="android:fontFamily">@font/jakarta</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Glass.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/jakarta</item>
+        <item name="android:fontFamily">@font/jakarta</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Glass.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/jakarta</item>
+        <item name="android:fontFamily">@font/jakarta</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- Large title of a main tab -->
+    <style name="Widget.Glass.ScreenTitle" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.Glass.Headline</item>
+        <item name="android:textColor">@color/colorTextPrimary</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <!-- Heading above a group of cards -->
+    <style name="Widget.Glass.SectionTitle" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.Glass.TitleLarge</item>
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textColor">@color/colorTextPrimary</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <!-- ───────── Bars ───────── -->
+    <!-- Floating glass toolbar under the status bar -->
+    <style name="Widget.Glass.Toolbar" parent="">
+        <item name="android:background">@drawable/glass_toolbar</item>
+        <item name="android:layout_marginLeft">@dimen/space_m</item>
+        <item name="android:layout_marginRight">@dimen/space_m</item>
+        <item name="android:layout_marginTop">@dimen/space_xs</item>
+        <item name="android:layout_marginBottom">@dimen/space_s</item>
+        <item name="android:minHeight">@dimen/toolbar_height</item>
+    </style>
+    <!-- Floating glass action bar at the bottom of a screen -->
+    <style name="Widget.Glass.BottomBar" parent="">
+        <item name="android:background">@drawable/glass_bottom_bar</item>
+        <item name="android:layout_marginLeft">@dimen/space_m</item>
+        <item name="android:layout_marginRight">@dimen/space_m</item>
+        <item name="android:layout_marginTop">@dimen/space_s</item>
+        <item name="android:layout_marginBottom">@dimen/space_m</item>
+    </style>
+    <style name="Widget.Glass.TabLayout" parent="Widget.Material3.TabLayout">
+        <item name="android:background">@drawable/glass_tab_track</item>
+        <item name="tabIndicator">@drawable/glass_chip_selected</item>
+        <item name="tabIndicatorGravity">stretch</item>
+        <item name="tabIndicatorFullWidth">true</item>
+        <item name="tabIndicatorColor">@null</item>
+        <item name="tabSelectedTextColor">@color/glass_on_accent</item>
+        <item name="tabTextColor">@color/colorTextSecondary</item>
+        <item name="tabRippleColor">@color/transparent</item>
+        <item name="tabTextAppearance">@style/TextAppearance.Glass.TitleSmall</item>
+    </style>
+    <style name="BottomNavActiveIndicator">
+        <item name="android:color">@color/transparent</item>
+    </style>
+
+    <!-- ───────── Cards and tiles ───────── -->
+    <style name="Widget.Glass.Card" parent="">
+        <item name="android:background">@drawable/glass_card_background</item>
+    </style>
+
+    <!-- Icon-beside-label cell inside a glass panel -->
+    <style name="Widget.Glass.Cell" parent="">
+        <item name="android:background">@drawable/glass_cell</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:stateListAnimator">@animator/glass_press</item>
+    </style>
+    <style name="Widget.Glass.CellLabel" parent="">
+        <item name="android:layout_marginStart">10dp</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textSize">@dimen/text_small</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/colorTextPrimary</item>
+    </style>
+    <!-- Selectable category chip -->
+    <style name="Widget.Glass.FilterChip" parent="">
+        <item name="android:background">@drawable/glass_chip</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:minWidth">56dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:textSize">@dimen/text_small</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/glass_chip_label</item>
+    </style>
+
+    <!-- ───────── Buttons ───────── -->
+    <!-- Default for every plain Button: flat fill dark enough for white text in both themes -->
+    <style name="Widget.App.Button" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="backgroundTint">@color/glass_button_tint</item>
+        <item name="android:textColor">@color/glass_button_label</item>
+        <item name="cornerRadius">@dimen/radius_sheet</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:stateListAnimator">@animator/glass_press</item>
+    </style>
+    <style name="Widget.Glass.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">@dimen/radius_sheet</item>
+        <item name="backgroundTint">@color/glass_surface_subtle</item>
+        <item name="strokeColor">@color/glass_selected_border</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:stateListAnimator">@animator/glass_press</item>
+    </style>
+    <style name="AppButton" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:background">@drawable/glass_button_primary</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:textColor">@color/glass_button_label</item>
+        <item name="android:textSize">@dimen/text_body_large</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:stateListAnimator">@animator/glass_press</item>
+    </style>
+    <style name="AppButton.Destructive" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:background">@drawable/glass_button_danger</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:textColor">@color/glass_button_label</item>
+        <item name="android:textSize">@dimen/text_body_large</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:stateListAnimator">@animator/glass_press</item>
+    </style>
+    <style name="AppButton.Tonal" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:background">@drawable/glass_button_background</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:textColor">@color/colorOnPrimaryContainer</item>
+        <item name="android:textSize">@dimen/text_body_large</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:stateListAnimator">@animator/glass_press</item>
+    </style>
+    <style name="AppButton.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="cornerRadius">@dimen/radius_sheet</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:textSize">@dimen/text_body_large</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:stateListAnimator">@animator/glass_press</item>
+    </style>
+
+    <style name="SmallFilterChip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="chipMinHeight">34dp</item>
+        <item name="chipCornerRadius">@dimen/radius_medium</item>
+        <item name="chipBackgroundColor">@color/glass_chip_fill</item>
+        <item name="chipStrokeColor">@color/glass_input_border</item>
+        <item name="chipStartPadding">8dp</item>
+        <item name="chipEndPadding">8dp</item>
+    </style>
+
+    <!-- ───────── Inputs and menus ───────── -->
+    <style name="Widget.Glass.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/glass_input</item>
+        <item name="boxStrokeColor">@color/glass_input_stroke</item>
+        <item name="boxCornerRadiusTopStart">@dimen/radius_medium</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_medium</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_medium</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_medium</item>
+    </style>
+    <style name="Widget.Glass.PopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/glass_popup_background</item>
+        <item name="android:popupElevation">0dp</item>
+    </style>
+
+    <!-- ───────── Sheets ───────── -->
+    <style name="AppBottomSheetStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@drawable/glass_sheet_background</item>
+        <item name="android:elevation">0dp</item>
+        <item name="paddingBottomSystemWindowInsets">true</item>
+    </style>
+    <style name="CustomBottomSheetStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@color/transparent</item>
+        <item name="android:elevation">0dp</item>
+        <item name="paddingBottomSystemWindowInsets">true</item>
+    </style>
+
+    <!-- ───────── Motion ───────── -->
+    <style name="Animation.Glass.Dialog" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/dialog_exit</item>
+    </style>
+
+    <!-- ───────── PDF editor bars ───────── -->
+    <style name="PeBarAction">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="PeBarIcon">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="PeBarLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="WmLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">14dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+        <item name="android:textColor">@color/colorTextSecondary</item>
+        <item name="android:textSize">@dimen/text_small</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="ThemeOverlay.App.Btn.Primary" parent="">
+        <item name="materialButtonStyle">@style/AppButton</item>
+    </style>
+
+    <style name="ThemeOverlay.App.Btn.Destructive" parent="">
+        <item name="materialButtonStyle">@style/AppButton.Destructive</item>
+    </style>
+
+    <style name="ThemeOverlay.App.Btn.Tonal" parent="">
+        <item name="materialButtonStyle">@style/AppButton.Tonal</item>
+    </style>
+
+    <style name="ThemeOverlay.App.Btn.Text" parent="">
+        <item name="materialButtonStyle">@style/AppButton.Text</item>
+    </style>
+
+    <style name="Animation.App.Screen" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/screen_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/screen_exit_behind</item>
+        <item name="android:activityCloseEnterAnimation">@anim/screen_enter_back</item>
+        <item name="android:activityCloseExitAnimation">@anim/screen_exit</item>
+    </style>
+
+</resources>

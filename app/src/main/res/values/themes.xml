@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.GlassPrint" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/glass_on_accent</item>
+        <item name="colorPrimaryContainer">@color/colorPrimaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/colorOnPrimaryContainer</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/glass_on_accent</item>
+        <item name="colorSecondaryContainer">@color/colorPrimaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/colorOnPrimaryContainer</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="colorErrorContainer">@color/colorErrorContainer</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="colorSurfaceVariant">@color/colorSurfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/colorOnSurfaceVariant</item>
+        <item name="colorSurfaceContainer">@color/colorSurface</item>
+        <item name="colorSurfaceContainerLow">@color/colorSurface</item>
+        <item name="colorSurfaceContainerHigh">@color/colorSurfaceVariant</item>
+        <item name="colorSurfaceContainerHighest">@color/colorSurfaceVariant</item>
+        <item name="colorOutline">@color/colorBorder</item>
+        <item name="colorOutlineVariant">@color/colorDivider</item>
+        <item name="android:textColorHint">@color/colorTextHint</item>
+
+        <!-- The gradient sits behind everything, system bars included. -->
+        <item name="android:windowBackground">@drawable/gradient_background</item>
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:navigationBarColor">@color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">@bool/isLightSystemBars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/isLightSystemBars</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement" tools:targetApi="35">true</item>
+
+        <item name="fontFamily">@font/jakarta</item>
+        <item name="android:fontFamily">@font/jakarta</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Glass.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Glass.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Glass.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Glass.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Glass.BodyMedium</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Glass.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Glass.LabelMedium</item>
+
+        <item name="bottomSheetDialogTheme">@style/AppBottomSheetDialogTheme</item>
+        <item name="android:windowAnimationStyle">@style/Animation.App.Screen</item>
+        <item name="materialButtonStyle">@style/Widget.App.Button</item>
+        <item name="tabStyle">@style/Widget.Glass.TabLayout</item>
+        <item name="textInputStyle">@style/Widget.Glass.TextInputLayout</item>
+        <item name="popupMenuStyle">@style/Widget.Glass.PopupMenu</item>
+        <item name="android:popupMenuStyle">@style/Widget.Glass.PopupMenu</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.App.Dialog</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.App.Dialog</item>
+        <item name="android:dialogTheme">@style/Theme.GlassPrint.Dialog</item>
+        <item name="dialogTheme">@style/Theme.GlassPrint.Dialog</item>
+    </style>
+
+    <style name="Theme.GlassPrint" parent="Base.Theme.GlassPrint" />
+
+    <!-- Scan editors: a dark canvas in both modes, so photos are judged against a neutral surface. -->
+    <style name="Theme.GlassPrint.Editor" parent="Theme.GlassPrint">
+        <item name="android:windowBackground">@color/editor_background</item>
+        <item name="glassDarkChrome">true</item>
+    </style>
+
+    <!-- Brand splash: white artwork on a gradient that has its own light and dark version. -->
+    <style name="Theme.GlassPrint.Splash" parent="Theme.GlassPrint">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+    </style>
+
+    <!-- System splash (SplashScreen API), replaced by Theme.GlassPrint.Splash on start. -->
+    <style name="Theme.GlassPrint.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_upper</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_system</item>
+        <item name="postSplashScreenTheme">@style/Theme.GlassPrint.Splash</item>
+    </style>
+
+    <!-- Dialogs and sheets. values-v31 adds the real window blur; without it the surface is
+         nearly opaque, so content stays readable on every device. -->
+    <style name="Base.ThemeOverlay.App.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="android:windowBackground">@drawable/glass_dialog_window</item>
+        <item name="android:backgroundDimAmount">@dimen/glass_dim</item>
+        <item name="android:windowAnimationStyle">@style/Animation.Glass.Dialog</item>
+        <item name="fontFamily">@font/jakarta</item>
+        <item name="android:fontFamily">@font/jakarta</item>
+    </style>
+    <style name="ThemeOverlay.App.Dialog" parent="Base.ThemeOverlay.App.Dialog" />
+
+    <style name="Base.Theme.GlassPrint.Dialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorOnPrimary">@color/glass_on_accent</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="materialButtonStyle">@style/Widget.App.Button</item>
+        <item name="android:windowBackground">@drawable/glass_dialog_window</item>
+        <item name="android:backgroundDimAmount">@dimen/glass_dim</item>
+        <item name="android:windowAnimationStyle">@style/Animation.Glass.Dialog</item>
+        <item name="fontFamily">@font/jakarta</item>
+        <item name="android:fontFamily">@font/jakarta</item>
+    </style>
+    <style name="Theme.GlassPrint.Dialog" parent="Base.Theme.GlassPrint.Dialog" />
+
+    <style name="Base.AppBottomSheetDialogTheme" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/AppBottomSheetStyle</item>
+        <item name="android:navigationBarColor">@color/colorSurface</item>
+        <item name="android:backgroundDimAmount">@dimen/glass_dim</item>
+        <item name="enableEdgeToEdge">false</item>
+    </style>
+    <style name="AppBottomSheetDialogTheme" parent="Base.AppBottomSheetDialogTheme" />
+
+    <!-- For sheets whose layout draws its own surface. -->
+    <style name="CustomBottomSheetDialogTheme" parent="AppBottomSheetDialogTheme">
+        <item name="bottomSheetStyle">@style/CustomBottomSheetStyle</item>
+    </style>
+</resources>

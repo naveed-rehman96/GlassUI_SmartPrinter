@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="46dp" android:height="46dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Background: Deep Orange -->
+    <path android:fillColor="#E65100"
+        android:pathData="M10,0L38,0Q48,0 48,10L48,38Q48,48 38,48L10,48Q0,48 0,38L0,10Q0,0 10,0Z"/>
+    <!-- Briefcase body -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M4,21L44,21Q46,21 46,23L46,41Q46,43 44,43L4,43Q2,43 2,41L2,23Q2,21 4,21Z"/>
+    <!-- Handle outer ring (white filled arc) -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M15,21L15,15Q15,9 24,9Q33,9 33,15L33,21L30,21L30,15Q30,12 24,12Q18,12 18,15L18,21Z"/>
+    <!-- Handle inner cutout (bg color) -->
+    <path android:fillColor="#E65100"
+        android:pathData="M18,21L18,15Q18,12 24,12Q30,12 30,15L30,21Z"/>
+    <!-- Horizontal divider -->
+    <path android:fillColor="#E65100" android:fillAlpha="0.14"
+        android:pathData="M2,31L46,31L46,33L2,33Z"/>
+    <!-- Clasp body -->
+    <path android:fillColor="#E65100" android:fillAlpha="0.65"
+        android:pathData="M19,28L29,28Q30,28 30,29L30,35Q30,36 29,36L19,36Q18,36 18,35L18,29Q18,28 19,28Z"/>
+    <!-- Clasp keyhole -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M22,30L26,30L26,34L22,34Z"/>
+    <!-- Lines in left compartment -->
+    <path android:fillColor="#E65100" android:fillAlpha="0.3"
+        android:pathData="M6,35L14,35L14,36.5L6,36.5Z"/>
+    <path android:fillColor="#E65100" android:fillAlpha="0.3"
+        android:pathData="M6,38.5L13,38.5L13,40L6,40Z"/>
+    <!-- Lines in right compartment -->
+    <path android:fillColor="#E65100" android:fillAlpha="0.3"
+        android:pathData="M34,35L42,35L42,36.5L34,36.5Z"/>
+    <path android:fillColor="#E65100" android:fillAlpha="0.3"
+        android:pathData="M34,38.5L41,38.5L41,40L34,40Z"/>
+</vector>

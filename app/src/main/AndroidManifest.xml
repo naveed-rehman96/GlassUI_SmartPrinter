@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.glassprint.scanner.app">
+    <!-- The app has no ads: drop the advertising ID permissions that Firebase Analytics adds. -->
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" tools:node="remove" />
+    <!-- Network -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <!-- Needed only pre-Android 10 to save PDFs into the public Downloads folder -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" /> <!-- Camera for scanning -->
+    <uses-permission android:name="android.permission.CAMERA" /> <!-- Contacts for printing -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" /> <!-- Camera hardware is used but not strictly required to install the app -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/app_icon"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@drawable/app_icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GlassPrint">
+
+        <!-- Splash (launcher) -->
+        <activity
+            android:name=".presentation.splash.SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.GlassPrint.Starting">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Main / Home (bottom nav host) -->
+        <activity
+            android:name=".presentation.main.MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- Language selection (first launch) -->
+        <activity
+            android:name=".presentation.language.LanguageSelectionActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- Feature activities -->
+        <activity
+            android:name=".presentation.photos.PhotosActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.collage.CollageActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.crop.PhotoCropActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.imagepreview.ImagePreviewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.pdfedit.PdfEditorActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".presentation.onboarding.OnboardingActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.print.PrintHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".presentation.print.PrintActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.webpage.WebpageActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.printables.PrintablesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.printables.PrintableItemsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.labels.LabelShapesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.labels.LabelsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.labels.LabelPreviewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.aidoc.AiDocumentActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.quizzes.ui.activities.QuizzesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.quizzes.ui.activities.ViewQuizActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.quizzes.ui.activities.QuizPreviewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.clipboard.ClipboardActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.formats.FormatLayoutActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.contacts.ContactsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- Notes -->
+        <activity
+            android:name=".presentation.notes.NotesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" /> <!-- PDF Preview -->
+        <activity
+            android:name=".presentation.pdf.PdfPreviewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- Calendar -->
+        <activity
+            android:name=".presentation.calendar.CalendarActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.calendar.CalendarCustomizeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- PDF Tools — Edit -->
+        <activity
+            android:name=".presentation.tools.edit.AddPageNumberActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.tools.edit.AddWatermarkActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.tools.edit.MergePdfActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.tools.edit.DeletePagesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.tools.edit.ReorderPagesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- PDF Tools — Convert -->
+        <activity
+            android:name=".presentation.tools.convert.ImageToPdfActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.tools.convert.DocumentConverterActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.tools.convert.QrToPdfActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- PDF Tools — Sign -->
+        <activity
+            android:name=".presentation.tools.sign.SignPdfActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <!-- PDF Tools — Security -->
+        <activity
+            android:name=".presentation.tools.security.PasswordProtectActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- Document Scanner -->
+        <activity
+            android:name=".presentation.scanner.activities.DocumentScannerActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.scanner.activities.CropAdjustActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.GlassPrint.Editor" />
+        <activity
+            android:name=".presentation.scanner.activities.ScanCropActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".presentation.scanner.activities.ScannedPagesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.GlassPrint.Editor" />
+        <activity
+            android:name=".presentation.scanner.activities.EditPageActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.GlassPrint.Editor" /> <!-- Text OCR -->
+        <activity
+            android:name=".presentation.ocr.TextOcrActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" /> <!-- ZXing QR Scanner Activity -->
+        <activity
+            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+            android:exported="false"
+            android:screenOrientation="fullSensor"
+            tools:replace="screenOrientation" />
+
+        <activity
+            android:name=".presentation.printables.PrintablePreviewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_provider_paths" />
+        </provider>
+
+        <meta-data
+            android:name="google_analytics_adid_collection_enabled"
+            android:value="false" />
+
+    </application>
+
+</manifest>

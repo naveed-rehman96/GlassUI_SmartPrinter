@@ -1,0 +1,27 @@
+# Secrets and machine-specific settings
+local.properties
+*.jks
+*.keystore
+keystore.properties
+.env*
+google-services.json
+
+# Build output
+build/
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+*.hprof
+
+# IDE and OS
+.idea/
+*.iml
+.DS_Store
+
+# Internal notes
+BUSINESS_MODEL.md
+UX_CHANGES.md

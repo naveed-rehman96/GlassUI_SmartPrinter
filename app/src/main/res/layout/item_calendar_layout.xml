@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="5dp">
+
+    <ImageView
+        android:id="@+id/iv_thumbnail"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:scaleType="fitXY"
+        android:background="@color/colorSurfaceVariant"
+        android:importantForAccessibility="no" />
+
+    <!-- Border overlay — swapped between selected and normal -->
+    <View
+        android:id="@+id/view_border"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:background="@drawable/bg_calendar_thumb_normal" />
+
+    <!-- Check badge (visible when selected) -->
+    <ImageView
+        android:id="@+id/iv_check"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="8dp"
+        android:src="@drawable/ic_check"
+        android:background="@drawable/glass_accent_circle"
+        android:padding="4dp"
+        android:visibility="gone"
+        android:contentDescription="@string/cd_selected" />
+
+</FrameLayout>

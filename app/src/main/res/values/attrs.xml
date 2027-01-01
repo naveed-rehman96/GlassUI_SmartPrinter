@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Set by themes whose screens are dark in both modes, so system bar icons stay light -->
+    <attr name="glassDarkChrome" format="boolean" />
+    <declare-styleable name="EmptyStateView">
+        <attr name="esvIcon" format="reference" />
+        <attr name="esvTitle" format="string|reference" />
+        <attr name="esvMessage" format="string|reference" />
+        <attr name="esvActionText" format="string|reference" />
+    </declare-styleable>
+    <declare-styleable name="ShimmerView">
+        <attr name="shimmerRadius" format="dimension" />
+    </declare-styleable>
+    <declare-styleable name="GlassBlurLayout">
+        <!-- Id of the GlassBackdropLayout whose content is blurred behind this view -->
+        <attr name="glassBackdrop" format="reference" />
+        <attr name="glassCornerRadius" format="dimension" />
+    </declare-styleable>
+    <!-- <drawable class="…GlassDrawable"> -->
+    <declare-styleable name="GlassDrawable">
+        <attr name="glassFillStart" format="color" />
+        <attr name="glassFillEnd" format="color" />
+        <attr name="glassSheen" format="color" />
+        <attr name="glassRimBright" format="color" />
+        <attr name="glassRimDim" format="color" />
+        <attr name="glassShadow" format="color" />
+        <attr name="glassRadius" format="dimension" />
+        <attr name="glassRimWidth" format="dimension" />
+        <attr name="glassShadowSize" format="dimension" />
+        <attr name="glassTopCornersOnly" format="boolean" />
+    </declare-styleable>
+</resources>

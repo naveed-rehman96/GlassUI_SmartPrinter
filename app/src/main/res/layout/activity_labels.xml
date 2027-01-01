@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Toolbar -->
+    <LinearLayout
+        style="@style/Widget.Glass.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="58dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_back"
+            android:contentDescription="@string/cd_back"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/labels"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold"
+            android:textColor="@color/colorTextPrimary"
+            android:layout_marginStart="12dp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/rectangle_label_templates"
+                android:textSize="@dimen/text_subtitle"
+                android:textStyle="bold"
+                android:textColor="@color/colorTextPrimary"
+                android:layout_marginBottom="12dp" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2">
+
+                <!-- 2 Per Sheet (selected) -->
+                <LinearLayout android:id="@+id/card_label_2"
+                    android:layout_width="0dp" android:layout_height="160dp"
+                    android:layout_columnWeight="1" android:layout_margin="6dp"
+                    android:orientation="vertical" android:gravity="center"
+                    android:padding="16dp" android:background="@drawable/glass_selected_background">
+                    <ImageView android:layout_width="56dp" android:layout_height="56dp"
+                        android:src="@drawable/ic_home_labels"
+                        android:scaleType="fitCenter" android:contentDescription="@string/ui_cd_per_sheet_2" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_2_per_sheet" android:textSize="@dimen/text_body"
+                        android:textStyle="bold" android:textColor="@color/colorTextPrimary"
+                        android:layout_marginTop="8dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_size_1x1_5" android:textSize="@dimen/text_caption"
+                        android:textColor="@color/colorTextSecondary" android:layout_marginTop="2dp" />
+                </LinearLayout>
+
+                <!-- 4 Per Sheet -->
+                <LinearLayout
+                    android:stateListAnimator="@animator/glass_press" android:id="@+id/card_label_4"
+                    android:layout_width="0dp" android:layout_height="160dp"
+                    android:layout_columnWeight="1" android:layout_margin="6dp"
+                    android:orientation="vertical" android:gravity="center"
+                    android:padding="16dp" android:background="@drawable/glass_card_background">
+                    <ImageView android:layout_width="56dp" android:layout_height="56dp"
+                        android:src="@drawable/ic_home_labels"
+                        android:scaleType="fitCenter" android:contentDescription="@string/ui_cd_per_sheet_4" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_4_per_sheet" android:textSize="@dimen/text_body"
+                        android:textStyle="bold" android:textColor="@color/colorTextPrimary"
+                        android:layout_marginTop="8dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_size_1x2_5" android:textSize="@dimen/text_caption"
+                        android:textColor="@color/colorTextSecondary" android:layout_marginTop="2dp" />
+                </LinearLayout>
+
+                <!-- 6 Per Sheet -->
+                <LinearLayout
+                    android:stateListAnimator="@animator/glass_press" android:id="@+id/card_label_6"
+                    android:layout_width="0dp" android:layout_height="160dp"
+                    android:layout_columnWeight="1" android:layout_margin="6dp"
+                    android:orientation="vertical" android:gravity="center"
+                    android:padding="16dp" android:background="@drawable/glass_card_background">
+                    <ImageView android:layout_width="56dp" android:layout_height="56dp"
+                        android:src="@drawable/ic_home_labels"
+                        android:scaleType="fitCenter" android:contentDescription="@string/ui_cd_per_sheet_6" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_6_per_sheet" android:textSize="@dimen/text_body"
+                        android:textStyle="bold" android:textColor="@color/colorTextPrimary"
+                        android:layout_marginTop="8dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_size_3_33x4" android:textSize="@dimen/text_caption"
+                        android:textColor="@color/colorTextSecondary" android:layout_marginTop="2dp" />
+                </LinearLayout>
+
+                <!-- 8 Per Sheet -->
+                <LinearLayout
+                    android:stateListAnimator="@animator/glass_press" android:id="@+id/card_label_8"
+                    android:layout_width="0dp" android:layout_height="160dp"
+                    android:layout_columnWeight="1" android:layout_margin="6dp"
+                    android:orientation="vertical" android:gravity="center"
+                    android:padding="16dp" android:background="@drawable/glass_card_background">
+                    <ImageView android:layout_width="56dp" android:layout_height="56dp"
+                        android:src="@drawable/ic_home_labels"
+                        android:scaleType="fitCenter" android:contentDescription="@string/ui_cd_per_sheet_8" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_8_per_sheet" android:textSize="@dimen/text_body"
+                        android:textStyle="bold" android:textColor="@color/colorTextPrimary"
+                        android:layout_marginTop="8dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_size_2x3" android:textSize="@dimen/text_caption"
+                        android:textColor="@color/colorTextSecondary" android:layout_marginTop="2dp" />
+                </LinearLayout>
+
+                <!-- 15 Per Sheet -->
+                <LinearLayout
+                    android:stateListAnimator="@animator/glass_press" android:id="@+id/card_label_15"
+                    android:layout_width="0dp" android:layout_height="160dp"
+                    android:layout_columnWeight="1" android:layout_margin="6dp"
+                    android:orientation="vertical" android:gravity="center"
+                    android:padding="16dp" android:background="@drawable/glass_card_background">
+                    <ImageView android:layout_width="56dp" android:layout_height="56dp"
+                        android:src="@drawable/ic_home_labels"
+                        android:scaleType="fitCenter" android:contentDescription="@string/ui_cd_per_sheet_15" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_15_per_sheet" android:textSize="@dimen/text_body"
+                        android:textStyle="bold" android:textColor="@color/colorTextPrimary"
+                        android:layout_marginTop="8dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_size_8_33x10" android:textSize="@dimen/text_caption"
+                        android:textColor="@color/colorTextSecondary" android:layout_marginTop="2dp" />
+                </LinearLayout>
+
+                <!-- 18 Per Sheet -->
+                <LinearLayout
+                    android:stateListAnimator="@animator/glass_press" android:id="@+id/card_label_18"
+                    android:layout_width="0dp" android:layout_height="160dp"
+                    android:layout_columnWeight="1" android:layout_margin="6dp"
+                    android:orientation="vertical" android:gravity="center"
+                    android:padding="16dp" android:background="@drawable/glass_card_background">
+                    <ImageView android:layout_width="56dp" android:layout_height="56dp"
+                        android:src="@drawable/ic_home_labels"
+                        android:scaleType="fitCenter" android:contentDescription="@string/ui_cd_per_sheet_18" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_18_per_sheet" android:textSize="@dimen/text_body"
+                        android:textStyle="bold" android:textColor="@color/colorTextPrimary"
+                        android:layout_marginTop="8dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_size_10x12" android:textSize="@dimen/text_caption"
+                        android:textColor="@color/colorTextSecondary" android:layout_marginTop="2dp" />
+                </LinearLayout>
+
+            </GridLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="12dp">
+        <Button
+            android:stateListAnimator="@animator/glass_press"
+            app:backgroundTint="@null"
+            android:id="@+id/btn_next"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/glass_button_primary"
+            android:text="@string/next"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_subtitle"
+            android:textStyle="bold"
+            android:textAllCaps="false" />
+    </LinearLayout>
+
+</LinearLayout>
